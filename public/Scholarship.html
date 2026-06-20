@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholarship | Iskolarly</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section id="page-application" class="spa-section" data-spa>
+
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="navbar-brand">
+      <div class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
+      <div class="brand-text">Iskolarly<span class="sub">Student Portal</span></div>
+    </a>
+    <div class="navbar-user">
+      <span class="user-name">Maria Santos</span>
+      <div class="user-avatar">M</div>
+    </div>
+  </div>
+</nav>
+
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Main</div>
+      <a href="Portal.html#dashboard" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-icon lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>Dashboard</a>
+      <a href="#notifications" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-icon lucide-bell"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg></span>Notifications<span class="badge-count">3</span></a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Scholarship</div>
+      <a href="#application" class="sidebar-link active"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-pen-icon lucide-notebook-pen"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg></span>Apply for Scholarship</a>
+      <a href="Portal.html#renewal" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-icon lucide-rotate-ccw"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>Renewal & Compliance</a>
+      <a href="#documents" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-icon lucide-folder"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>My Documents</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Account</div>
+      <a href="Portal.html#profile" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-user-icon lucide-square-user"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></span>My Profile</a>
+      <a href="Authentication.html#login" class="sidebar-link" onclick="return confirm('Are you sure you want to log out?')"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-door-open-icon lucide-door-open"><path d="M11 20H2"/><path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z"/><path d="M11 4H8a2 2 0 0 0-2 2v14"/><path d="M14 12h.01"/><path d="M22 20h-3"/></svg></span>Log Out</a>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <div class="page-hero" style="margin:-32px -32px 32px;border-radius:0;padding:36px 32px 32px;">
+      <div style= "border-radius: 8px;" class="eyebrow">Scholarship Application</div>
+      <h1 style="font-size:1.8rem;">Apply for a Scholarship</h1>
+      <p>Complete all required fields and upload the necessary documents. Incomplete applications will not be processed.</p>
+    </div>
+
+    <!-- Step indicator -->
+    <div style="display:flex;gap:0;margin-bottom:32px;background:var(--white);border-radius:var(--radius-lg);padding:20px 24px;box-shadow:var(--shadow);">
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle active" id="app-sc1">1</div>
+        <span class="step-label active" style="font-size:.7rem;">Choose Program</span>
+      </div>
+      <div class="step-line" id="app-sl1"></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle" id="app-sc2">2</div>
+        <span class="step-label" style="font-size:.7rem;">Application Form</span>
+      </div>
+      <div class="step-line" id="app-sl2"></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle" id="app-sc3">3</div>
+        <span class="step-label" style="font-size:.7rem;">Upload Documents</span>
+      </div>
+      <div class="step-line" id="app-sl3"></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle" id="app-sc4">4</div>
+        <span class="step-label" style="font-size:.7rem;">Review & Submit</span>
+      </div>
+    </div>
+
+    <!-- STEP 1: Choose Program -->
+    <div id="app-step1">
+      <div class="card mb-24">
+        <div class="card-header"><h2>Select Scholarship Program</h2><span class="badge badge-gold">Step 1 of 4</span></div>
+        <p class="text-muted mb-24" style="font-size:.9rem;">Choose the scholarship program you wish to apply for. You may only submit one application per program per academic year.</p>
+        <div style="display:flex;flex-direction:column;gap:16px;" id="app-program-list">
+          <div class="ribbon-card program-option" data-id="1" onclick="app_selectProgram(this)" style="padding:20px 20px 20px 28px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div class="flex items-start gap-14">
+                <input type="radio" name="program" value="1" style="margin-top:3px;accent-color:var(--navy);" />
+                <div>
+                  <h4 style="margin-bottom:4px;">Scholarship #1</h4>
+                  <p style="font-size:.85rem;color:var(--muted);margin-bottom:10px;">Scholarship program description is displayed here.</p>
+                  <div class="flex gap-8 wrap">
+                    <span class="badge badge-active">Availability</span>
+                    <span class="badge badge-gold">₱0 / yr</span>
+                    <span class="badge badge-review"># slots</span>
+                  </div>
+                </div>
+              </div>
+              <div style="text-align:right;flex-shrink:0;">
+                <div style="font-size:.75rem;color:var(--muted);">Deadline</div>
+                <div style="font-weight:600;font-size:.875rem;">January 1, 2067</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ribbon-card program-option" data-id="2" onclick="app_selectProgram(this)" style="padding:20px 20px 20px 28px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div class="flex items-start gap-14">
+                <input type="radio" name="program" value="2" style="margin-top:3px;accent-color:var(--navy);" />
+                <div>
+                  <h4 style="margin-bottom:4px;">Scholarship #2</h4>
+                  <p style="font-size:.85rem;color:var(--muted);margin-bottom:10px;">Scholarship program description is displayed here.</p>
+                  <div class="flex gap-8 wrap">
+                    <span class="badge badge-active">Availability</span>
+                    <span class="badge badge-gold">₱0 / yr</span>
+                    <span class="badge badge-review"># slots</span>
+                  </div>
+                </div>
+              </div>
+              <div style="text-align:right;flex-shrink:0;">
+                <div style="font-size:.75rem;color:var(--muted);">Deadline</div>
+                <div style="font-weight:600;font-size:.875rem;">January 1, 2067</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ribbon-card program-option" data-id="3" onclick="app_selectProgram(this)" style="padding:20px 20px 20px 28px;cursor:pointer;border:2px solid transparent;transition:border-color .2s;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div class="flex items-start gap-14">
+                <input type="radio" name="program" value="3" style="margin-top:3px;accent-color:var(--navy);" />
+                <div>
+                  <h4 style="margin-bottom:4px;"> Scholarship #3</h4>
+                  <p style="font-size:.85rem;color:var(--muted);margin-bottom:10px;">Scholarship program description is displayed here.</p>
+                  <div class="flex gap-8 wrap">
+                    <span class="badge badge-active">Availability</span>
+                    <span class="badge badge-gold">₱0 / yr</span>
+                    <span class="badge badge-review"># slots</span>
+                  </div>
+                </div>
+              </div>
+              <div style="text-align:right;flex-shrink:0;">
+                <div style="font-size:.75rem;color:var(--muted);">Deadline</div>
+                <div style="font-weight:600;font-size:.875rem;">January 1, 2067</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="app-program-err" class="alert alert-danger mt-16" style="display:none;">
+          <span class="alert-icon">⚠️</span><div>Please select a scholarship program to continue.</div>
+        </div>
+        <div class="flex justify-end mt-24">
+          <button class="btn btn-primary" onclick="app_goToStep(2)">Next: Application Form →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2: Application Form -->
+    <div id="app-step2" style="display:none;">
+      <div class="card mb-24">
+        <div class="card-header"><h2>Application Form</h2><span class="badge badge-gold">Step 2 of 4</span></div>
+        <div class="alert alert-info mb-24">
+          <span class="alert-icon">ℹ️</span>
+          <div>Your personal and academic information has been pre-filled from your profile. Please review and update if necessary.</div>
+        </div>
+
+        <h4 style="margin-bottom:16px;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;">A. Personal Information</h4>
+        <div class="form-row">
+          <div class="form-group"><label>Full Name <span class="required">*</span></label><input type="text" class="form-control" value="Santos, Maria C." /></div>
+          <div class="form-group"><label>Date of Birth <span class="required">*</span></label><input type="date" class="form-control" value="2002-04-15" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Contact Number <span class="required">*</span></label><input type="tel" class="form-control" value="09123456789" /></div>
+          <div class="form-group"><label>Email Address <span class="required">*</span></label><input type="email" class="form-control" value="msantos@school.edu.ph" /></div>
+        </div>
+        <div class="form-group"><label>Permanent Address <span class="required">*</span></label><input type="text" class="form-control" value="123 Rizal St., Brgy. San Jose, Angono, Rizal" /></div>
+
+        <hr class="divider" />
+        <h4 style="margin-bottom:16px;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;">B. Academic Information</h4>
+        <div class="form-row">
+          <div class="form-group"><label>Student ID <span class="required">*</span></label><input type="text" class="form-control" value="2021-00123" /></div>
+          <div class="form-group"><label>Year Level <span class="required">*</span></label><select class="form-control"><option>3rd Year</option></select></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>College <span class="required">*</span></label><input type="text" class="form-control" value="College of Nursing and Health Sciences" /></div>
+          <div class="form-group"><label>Degree Program <span class="required">*</span></label><input type="text" class="form-control" value="Bachelor of Science in Nursing" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Current GPA / GWA <span class="required">*</span></label><input type="number" class="form-control" value="1.45" step="0.01" /><span class="form-hint">On a 1.0–5.0 scale. 1.0 = highest.</span></div>
+          <div class="form-group"><label>Units Enrolled <span class="required">*</span></label><input type="number" class="form-control" value="21" /></div>
+        </div>
+        <div class="form-group"><label>Academic Term Applying For <span class="required">*</span></label>
+          <select class="form-control"><option>1st Semester, AY 2025–2026</option><option>2nd Semester, AY 2025–2026</option></select>
+        </div>
+
+        <hr class="divider" />
+        <h4 style="margin-bottom:16px;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;">C. Family & Financial Background</h4>
+        <div class="form-row">
+          <div class="form-group"><label>Father's Name</label><input type="text" class="form-control" placeholder="Full name or N/A" /></div>
+          <div class="form-group"><label>Father's Occupation</label><input type="text" class="form-control" placeholder="Occupation or N/A" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Mother's Name</label><input type="text" class="form-control" placeholder="Full name or N/A" /></div>
+          <div class="form-group"><label>Mother's Occupation</label><input type="text" class="form-control" placeholder="Occupation or N/A" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>No. of Siblings <span class="required">*</span></label><input type="number" class="form-control" min="0" placeholder="0" /></div>
+          <div class="form-group"><label>Annual Family Income <span class="required">*</span></label>
+            <select class="form-control"><option>Below ₱50,000</option><option selected>₱50,001 – ₱100,000</option><option>₱100,001 – ₱250,000</option><option>₱250,001 – ₱500,000</option><option>Above ₱500,000</option></select>
+          </div>
+        </div>
+        <div class="form-group"><label>Are you currently receiving any other scholarship or financial aid?</label>
+          <div class="flex gap-24 mt-8">
+            <div class="check-group"><input type="radio" name="other-schol" value="no" id="app-os-no" checked /><label for="app-os-no">No</label></div>
+            <div class="check-group"><input type="radio" name="other-schol" value="yes" id="app-os-yes" /><label for="app-os-yes">Yes (please specify below)</label></div>
+          </div>
+        </div>
+        <div class="form-group"><label>Other Scholarship Details <span class="optional">(if yes)</span></label><input type="text" class="form-control" placeholder="Name of scholarship / grant" /></div>
+
+        <div class="flex justify-between mt-24">
+          <button class="btn btn-outline" onclick="app_goToStep(1)">← Back</button>
+          <button class="btn btn-primary" onclick="app_goToStep(3)">Next: Upload Documents →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3: Upload Documents -->
+    <div id="app-step3" style="display:none;">
+      <div class="card mb-24">
+        <div class="card-header"><h2>Upload Required Documents</h2><span class="badge badge-gold">Step 3 of 4</span></div>
+        <div class="alert alert-warn mb-24">
+          <span class="alert-icon">⚠️</span>
+          <div><strong>Accepted formats:</strong> PDF, JPG, PNG · <strong>Max file size:</strong> 5MB per file · All documents must be clear and legible.</div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <!-- Doc items -->
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">📄 Certified True Copy of Grades <span class="required">*</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">Latest official grades issued and signed by the Registrar.</p></div>
+              <span class="badge badge-pending" id="app-doc1-status">Not Uploaded</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc1').click()" id="app-area1">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG up to 5MB</p>
+            </div>
+            <input type="file" id="app-doc1" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" onchange="app_handleFile(this,'app-area1','app-doc1-status','app-flist1')" />
+            <div class="file-list" id="app-flist1"></div>
+          </div>
+
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">📄 Certificate of Enrollment / Registration Form <span class="required">*</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">Current term enrollment certificate from the Registrar's Office.</p></div>
+              <span class="badge badge-pending" id="app-doc2-status">Not Uploaded</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc2').click()" id="app-area2">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG up to 5MB</p>
+            </div>
+            <input type="file" id="app-doc2" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" onchange="app_handleFile(this,'app-area2','app-doc2-status','app-flist2')" />
+            <div class="file-list" id="app-flist2"></div>
+          </div>
+
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">📄 Proof of Household Income <span class="required">*</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">ITR, Certificate of Indigency, or barangay-certified income document.</p></div>
+              <span class="badge badge-pending" id="app-doc3-status">Not Uploaded</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc3').click()" id="app-area3">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG up to 5MB</p>
+            </div>
+            <input type="file" id="app-doc3" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" onchange="app_handleFile(this,'app-area3','app-doc3-status','app-flist3')" />
+            <div class="file-list" id="app-flist3"></div>
+          </div>
+
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">🪪 Government-Issued ID <span class="required">*</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">PhilSys, UMID, Passport, or any valid government ID (front & back).</p></div>
+              <span class="badge badge-pending" id="app-doc4-status">Not Uploaded</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc4').click()" id="app-area4">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG up to 5MB</p>
+            </div>
+            <input type="file" id="app-doc4" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" onchange="app_handleFile(this,'app-area4','app-doc4-status','app-flist4')" />
+            <div class="file-list" id="app-flist4"></div>
+          </div>
+
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">📸 2×2 ID Photo <span class="required">*</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">Recent, white background, formal attire.</p></div>
+              <span class="badge badge-pending" id="app-doc5-status">Not Uploaded</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc5').click()" id="app-area5">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">JPG, PNG up to 2MB</p>
+            </div>
+            <input type="file" id="app-doc5" style="display:none;" accept=".jpg,.jpeg,.png" onchange="app_handleFile(this,'app-area5','app-doc5-status','app-flist5')" />
+            <div class="file-list" id="app-flist5"></div>
+          </div>
+
+          <div class="ribbon-card" style="padding:18px 18px 18px 26px;">
+            <div class="flex justify-between items-start wrap gap-12">
+              <div><h4 style="font-size:.9rem;margin-bottom:4px;">📎 Supporting Documents <span class="optional">(optional)</span></h4>
+                <p style="font-size:.8rem;color:var(--muted);">Awards, certificates, recommendation letters, or other supporting materials.</p></div>
+              <span class="badge badge-inactive" id="app-doc6-status">Optional</span>
+            </div>
+            <div class="file-upload-area mt-12" onclick="document.getElementById('app-doc6').click()" id="app-area6">
+              <div class="upload-icon">📤</div>
+              <p><strong>Click to upload</strong> or drag and drop</p>
+              <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG up to 5MB each · Multiple files allowed</p>
+            </div>
+            <input type="file" id="app-doc6" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" multiple onchange="app_handleFile(this,'app-area6','app-doc6-status','app-flist6')" />
+            <div class="file-list" id="app-flist6"></div>
+          </div>
+        </div>
+
+        <div class="flex justify-between mt-24">
+          <button class="btn btn-outline" onclick="app_goToStep(2)">← Back</button>
+          <button class="btn btn-primary" onclick="app_goToStep(4)">Next: Review & Submit →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4: Review & Submit -->
+    <div id="app-step4" style="display:none;">
+      <div class="card mb-24">
+        <div class="card-header"><h2>Review & Submit Application</h2><span class="badge badge-gold">Step 4 of 4</span></div>
+        <div class="alert alert-warn mb-24">
+          <span class="alert-icon">⚠️</span>
+          <div>Once submitted, you cannot edit your application. Ensure all information is accurate before submitting.</div>
+        </div>
+
+        <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:16px;">
+          <h4 style="margin-bottom:12px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);">Selected Program</h4>
+          <div class="flex items-center gap-12">
+            <span style="font-size:1.4rem;">🏅</span>
+            <div><strong>Scholarship #1</strong><br><span style="font-size:.82rem;color:var(--muted);">₱25,000/year · 50 slots available · Deadline: July 31, 2025</span></div>
+          </div>
+        </div>
+
+        <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:16px;">
+          <h4 style="margin-bottom:12px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);">Personal Information</h4>
+          <div class="grid-2" style="gap:12px;">
+            <div><span style="font-size:.75rem;color:var(--muted);">Full Name</span><br><strong>Santos, Maria C.</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Date of Birth</span><br><strong>April 15, 2002</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Contact</span><br><strong>09123456789</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Email</span><br><strong>msantos@school.edu.ph</strong></div>
+          </div>
+        </div>
+
+        <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:16px;">
+          <h4 style="margin-bottom:12px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);">Academic Information</h4>
+          <div class="grid-2" style="gap:12px;">
+            <div><span style="font-size:.75rem;color:var(--muted);">Student ID</span><br><strong>2021-00123</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Year Level</span><br><strong>3rd Year</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Course</span><br><strong>BS Nursing</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">GPA / GWA</span><br><strong>1.45</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Term</span><br><strong>1st Sem, AY 2025–2026</strong></div>
+            <div><span style="font-size:.75rem;color:var(--muted);">Units</span><br><strong>21 units</strong></div>
+          </div>
+        </div>
+
+        <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:24px;">
+          <h4 style="margin-bottom:12px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);">Uploaded Documents</h4>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="flex items-center gap-10"><span style="color:var(--success);">✓</span><span style="font-size:.875rem;">Certified True Copy of Grades</span><span class="badge badge-approved" style="margin-left:auto;">Uploaded</span></div>
+            <div class="flex items-center gap-10"><span style="color:var(--success);">✓</span><span style="font-size:.875rem;">Certificate of Enrollment</span><span class="badge badge-approved" style="margin-left:auto;">Uploaded</span></div>
+            <div class="flex items-center gap-10"><span style="color:var(--success);">✓</span><span style="font-size:.875rem;">Proof of Household Income</span><span class="badge badge-approved" style="margin-left:auto;">Uploaded</span></div>
+            <div class="flex items-center gap-10"><span style="color:var(--success);">✓</span><span style="font-size:.875rem;">Government-Issued ID</span><span class="badge badge-approved" style="margin-left:auto;">Uploaded</span></div>
+            <div class="flex items-center gap-10"><span style="color:var(--success);">✓</span><span style="font-size:.875rem;">2×2 ID Photo</span><span class="badge badge-approved" style="margin-left:auto;">Uploaded</span></div>
+          </div>
+        </div>
+
+        <hr class="divider" />
+        <h4 style="margin-bottom:16px;">Declaration & Certification</h4>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px;">
+          <div class="check-group"><input type="checkbox" id="app-cert1" /><label for="app-cert1">I certify that all information provided in this application is true, complete, and accurate. I understand that any false statement may result in disqualification or termination of scholarship. <span class="required">*</span></label></div>
+          <div class="check-group"><input type="checkbox" id="app-cert2" /><label for="app-cert2">I consent to the verification of the information provided, including academic records and family background, by authorized school personnel. <span class="required">*</span></label></div>
+          <div class="check-group"><input type="checkbox" id="app-cert3" /><label for="app-cert3">I agree to comply with all scholarship terms, conditions, and renewal requirements throughout the duration of the scholarship. <span class="required">*</span></label></div>
+        </div>
+
+        <div class="flex justify-between">
+          <button class="btn btn-outline" onclick="app_goToStep(3)">← Back</button>
+          <button class="btn btn-gold btn-lg" onclick="app_submitApplication()">📤 Submit Application</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Success Modal -->
+<div class="modal-overlay" id="app-successModal">
+  <div class="modal">
+    <div class="modal-body text-center" style="padding:48px 32px;">
+      <div style="font-size:3rem;margin-bottom:16px;">🎉</div>
+      <h2 style="font-size:1.5rem;margin-bottom:8px;">Application Submitted!</h2>
+      <p style="color:var(--muted);margin-bottom:8px;">Your application has been successfully submitted for review.</p>
+      <div style="background:var(--slate);border-radius:var(--radius);padding:16px;margin:20px 0;">
+        <div style="font-size:.8rem;color:var(--muted);">Application Reference Number</div>
+        <div style="font-weight:700;font-size:1.2rem;font-family:monospace;color:var(--navy);">#APP-2025-00142</div>
+      </div>
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:28px;">You will receive an email confirmation shortly. The review process takes 5–10 business days. Track your status on your dashboard.</p>
+      <a href="Portal.html#dashboard" class="btn btn-primary btn-lg w-full">Go to My Dashboard</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  let currentStep = 1;
+  let selectedProgram = null;
+
+  function app_selectProgram(el) {
+    document.querySelectorAll('.program-option').forEach(o => o.style.borderColor = 'transparent');
+    el.style.borderColor = 'var(--navy)';
+    selectedProgram = el.dataset.id;
+    el.querySelector('input[type=radio]').checked = true;
+    document.getElementById('app-program-err').style.display = 'none';
+  }
+
+  function app_goToStep(n) {
+    if (n > currentStep) {
+      if (currentStep === 1 && !selectedProgram) {
+        document.getElementById('app-program-err').style.display = 'flex'; return;
+      }
+    }
+    document.getElementById('step' + currentStep).style.display = 'none';
+    currentStep = n;
+    document.getElementById('step' + n).style.display = 'block';
+    app_updateSteps();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function app_updateSteps() {
+    for (let i = 1; i <= 4; i++) {
+      const c = document.getElementById('sc'+i);
+      if (i < currentStep)       { c.className='step-circle done'; c.textContent='✓'; }
+      else if (i === currentStep){ c.className='step-circle active'; c.textContent=i; }
+      else                       { c.className='step-circle'; c.textContent=i; }
+    }
+    for (let i = 1; i <= 3; i++) {
+      const l = document.getElementById('sl'+i);
+      if (l) l.className = 'step-line' + (i < currentStep ? ' done' : '');
+    }
+  }
+
+  function app_handleFile(input, areaId, statusId, listId) {
+    const files = Array.from(input.files);
+    if (!files.length) return;
+    const statusEl = document.getElementById(statusId);
+    statusEl.className = 'badge badge-approved';
+    statusEl.textContent = files.length > 1 ? files.length + ' Files Uploaded' : 'Uploaded';
+    const area = document.getElementById(areaId);
+    area.style.borderColor = 'var(--success)';
+    area.style.background  = 'var(--success-bg)';
+    const list = document.getElementById(listId);
+    list.innerHTML = '';
+    files.forEach(f => {
+      const item = document.createElement('div');
+      item.className = 'file-item';
+      item.innerHTML = `<div class="file-name"><span>📎</span>${f.name} <span style="color:var(--muted);font-size:.75rem;">(${(f.size/1024).toFixed(1)} KB)</span></div><button class="remove-file" onclick="app_removeFile(this,'${areaId}','${statusId}','${listId}')">✕</button>`;
+      list.appendChild(item);
+    });
+  }
+
+  function app_removeFile(btn, areaId, statusId, listId) {
+    btn.closest('.file-item').remove();
+    if (!document.getElementById(listId).children.length) {
+      const s = document.getElementById(statusId);
+      s.className = 'badge badge-pending'; s.textContent = 'Not Uploaded';
+      const a = document.getElementById(areaId);
+      a.style.borderColor = ''; a.style.background = '';
+    }
+  }
+
+  function app_countWords(el) {
+    const words = el.value.trim().split(/\s+/).filter(w => w).length;
+    document.getElementById('word-count').textContent = words + ' words';
+    document.getElementById('word-count').style.color = words >= 100 ? 'var(--success)' : 'var(--muted)';
+  }
+
+  function app_submitApplication() {
+    const checks = ['app-cert1','app-cert2','app-cert3'];
+    if (!checks.every(id => document.getElementById(id).checked)) {
+      alert('Please confirm all declaration items before submitting.');
+      return;
+    }
+    document.getElementById('app-successModal').classList.add('open');
+  }
+</script>
+
+</section>
+
+<section id="page-documents" class="spa-section" data-spa style="display:none;">
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="navbar-brand"><div class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div><div class="brand-text">Iskolarly<span class="sub">Student Portal</span></div></a>
+    <div class="navbar-user"><span class="user-name">Maria Santos</span><div class="user-avatar">M</div></div>
+  </div>
+</nav>
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Main</div>
+      <a href="Portal.html#dashboard" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-icon lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>Dashboard</a>
+      <a href="#notifications" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-icon lucide-bell"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg></span>Notifications<span class="badge-count">3</span></a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Scholarship</div>
+      <a href="#application" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-pen-icon lucide-notebook-pen"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg></span>Apply for Scholarship</a>
+      <a href="Portal.html#renewal" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-icon lucide-rotate-ccw"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>Renewal & Compliance</a>
+      <a href="#documents" class="sidebar-link active"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-icon lucide-folder"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>My Documents</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Account</div>
+      <a href="Portal.html#profile" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-user-icon lucide-square-user"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></span>My Profile</a>
+      <a href="Authentication.html#login" class="sidebar-link" onclick="return confirm('Are you sure you want to log out?')"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-door-open-icon lucide-door-open"><path d="M11 20H2"/><path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z"/><path d="M11 4H8a2 2 0 0 0-2 2v14"/><path d="M14 12h.01"/><path d="M22 20h-3"/></svg></span>Log Out</a>
+    </div>
+  </aside>
+  <main class="main-content">
+    <div class="page-hero" style="margin:-32px -32px 32px;border-radius:0;padding:36px 32px 32px;">
+      <div class="eyebrow">Document Center</div>
+      <h1 style="font-size:1.8rem;">My Documents</h1>
+      <p>View, download, and manage all documents you have submitted to the scholarship office.</p>
+    </div>
+
+    <div class="alert alert-info mb-24">
+      <span class="alert-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg></span>
+      <div>Documents flagged as <strong>Needs Resubmission</strong> must be replaced before your application can proceed. Click "Replace" to upload a new version.</div>
+    </div>
+
+    <!-- Upload new -->
+    <div class="card mb-24">
+      <div class="card-header"><h3>Upload New Document</h3></div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Document Type <span class="required">*</span></label>
+          <select class="form-control" id="docs-new-doc-type" name="document_type">
+            <option value="">Select document type</option>
+            <option value="ctc_grades">Certified True Copy of Grades</option>
+            <option value="cert_enrollment">Certificate of Enrollment</option>
+            <option value="proof_income">Proof of Household Income</option>
+            <option value="gov_id">Government-Issued ID</option>
+            <option value="id_photo">2×2 ID Photo</option>
+            <option value="recommendation_letter">Recommendation Letter</option>
+            <option value="award_certificate">Award / Certificate</option>
+            <option value="other">Other Supporting Document</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Academic Term</label>
+          <select class="form-control" id="docs-new-doc-term" name="academic_term">
+            <option value="">Select term</option>
+            <option value="1st_sem_2025_2026">1st Semester, AY 2025–2026</option>
+            <option value="2nd_sem_2025_2026">2nd Semester, AY 2025–2026</option>
+          </select>
+        </div>
+      </div>
+      <div class="file-upload-area" onclick="document.getElementById('docs-new-doc-file').click()" id="docs-new-doc-area">
+        <div class="upload-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload-icon lucide-upload"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></svg></div>
+        <p><strong>Click to upload</strong> or drag and drop</p>
+        <p style="font-size:.75rem;margin-top:4px;">PDF, JPG, PNG · Max 5MB</p>
+      </div>
+      <input type="file" id="docs-new-doc-file" style="display:none;" accept=".pdf,.jpg,.jpeg,.png" onchange="docs_handleNewDoc(this)" />
+      <div id="docs-new-doc-preview" style="margin-top:12px;display:none;">
+        <div class="file-item"><div class="file-name"><span>📎</span><span id="docs-new-doc-name"></span></div><button class="remove-file" onclick="docs_clearNewDoc()">✕</button></div>
+      </div>
+      <div class="flex justify-end mt-16">
+        <button class="btn btn-primary" onclick="docs_uploadNewDoc()">Upload Document</button>
+      </div>
+    </div>
+
+    <!-- Document list tabs -->
+    <div class="card">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="docs_switchTab(this,'docs-tab-all')">All Documents</button>
+        <button class="tab-btn" onclick="docs_switchTab(this,'docs-tab-approved')">Verified</button>
+        <button class="tab-btn" onclick="docs_switchTab(this,'docs-tab-pending')">Pending Review</button>
+        <button class="tab-btn" onclick="docs_switchTab(this,'docs-tab-flagged')">Needs Action</button>
+      </div>
+
+      <div id="docs-tab-all" class="tab-panel active">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Document</th><th>Term</th><th>Uploaded</th><th>Size</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text-icon lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><strong>Certified True Copy of Grades</strong></div></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td>428 KB</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_001')">View</button><button class="btn btn-sm btn-outline" onclick="docs_downloadDoc('doc_001')">Download</button></div></td></tr>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text-icon lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><strong>Certificate of Enrollment</strong></div></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td>192 KB</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_002')">View</button><button class="btn btn-sm btn-outline" onclick="docs_downloadDoc('doc_002')">Download</button></div></td></tr>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text-icon lucide-file-text"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span><strong>Proof of Household Income</strong></div></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td>611 KB</td><td><span class="badge badge-pending">Pending</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_003')">View</button><button class="btn btn-sm btn-outline" onclick="docs_downloadDoc('doc_003')">⬇ Download</button></div></td></tr>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-id-card-icon lucide-id-card"><path d="M16 10h2"/><path d="M16 14h2"/><path d="M6.17 15a3 3 0 0 1 5.66 0"/><circle cx="9" cy="11" r="2"/><rect x="2" y="5" width="20" height="14" rx="2"/></svg></span><strong>Government-Issued ID</strong></div></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td>875 KB</td><td><span class="badge badge-rejected">✗ Needs Resubmission</span></td><td><div class="td-actions"><button class="btn btn-sm btn-danger" onclick="docs_replaceDoc('doc_004')">↩ Replace</button><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_004')">View</button></div></td></tr>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera-icon lucide-camera"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"/><circle cx="12" cy="13" r="3"/></svg></span><strong>2×2 ID Photo</strong></div></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td>120 KB</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_005')">View</button><button class="btn btn-sm btn-outline" onclick="docs_downloadDoc('doc_005')">Download</button></div></td></tr>
+              <tr><td><div class="flex items-center gap-10"><span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paperclip-icon lucide-paperclip"><path d="m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551"/></svg></span><strong>Academic Achievement Certificate</strong></div></td><td>—</td><td>May 20, 2025</td><td>340 KB</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_006')">View</button><button class="btn btn-sm btn-outline" onclick="docs_downloadDoc('doc_006')">Download</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="docs-tab-approved" class="tab-panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Document</th><th>Term</th><th>Uploaded</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Certified True Copy of Grades</strong></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_001')">View</button></div></td></tr>
+              <tr><td><strong>Certificate of Enrollment</strong></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_002')">View</button></div></td></tr>
+              <tr><td><strong>2×2 ID Photo</strong></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_005')">View</button></div></td></tr>
+              <tr><td><strong>Academic Achievement Certificate</strong></td><td>—</td><td>May 20, 2025</td><td><span class="badge badge-approved">✓ Verified</span></td><td><div class="td-actions"><button class="btn btn-sm btn-outline" onclick="docs_viewDoc('doc_006')">View</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="docs-tab-pending" class="tab-panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Document</th><th>Term</th><th>Uploaded</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Proof of Household Income</strong></td><td>1st Sem AY 2025–2026</td><td>June 1, 2025</td><td><span class="badge badge-pending">⏳ Pending Review</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div id="docs-tab-flagged" class="tab-panel">
+        <div class="alert alert-danger mb-16">
+          <span class="alert-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+          <div><strong>Action Required:</strong> Your Government-Issued ID was flagged. Reason: <em>"Image is blurry and illegible. Please upload a clearer scan or photo."</em></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Document</th><th>Reason</th><th>Flagged On</th><th>Actions</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Government-Issued ID</strong></td><td style="font-size:.82rem;color:var(--danger);">Image is blurry and illegible.</td><td>June 5, 2025</td><td><button class="btn btn-sm btn-danger" onclick="docs_replaceDoc('doc_004')">↩ Replace File</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Storage info -->
+    <div class="card mt-24">
+      <div class="card-header"><h3>Storage Usage</h3></div>
+      <div class="flex items-center gap-16 wrap">
+        <div style="flex:1;min-width:200px;">
+          <div class="progress-bar" style="height:10px;"><div class="progress-fill" style="width:35%;"></div></div>
+          <div class="flex justify-between mt-8">
+            <span style="font-size:.8rem;color:var(--muted);">2.6 MB used</span>
+            <span style="font-size:.8rem;color:var(--muted);">of 50 MB</span>
+          </div>
+        </div>
+        <div style="text-align:right;"><span style="font-size:.8rem;color:var(--muted);">6 documents uploaded</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Toast -->
+<div class="toast-container" id="docs-tc"></div>
+
+<script>
+  function docs_switchTab(btn, tabId) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(tabId).classList.add('active');
+  }
+  function docs_handleNewDoc(input) {
+    if (!input.files[0]) return;
+    document.getElementById('docs-new-doc-name').textContent = input.files[0].name;
+    document.getElementById('docs-new-doc-preview').style.display = 'block';
+    document.getElementById('docs-new-doc-area').style.borderColor = 'var(--success)';
+    document.getElementById('docs-new-doc-area').style.background = 'var(--success-bg)';
+  }
+  function docs_clearNewDoc() {
+    document.getElementById('docs-new-doc-file').value = '';
+    document.getElementById('docs-new-doc-preview').style.display = 'none';
+    document.getElementById('docs-new-doc-area').style.borderColor = '';
+    document.getElementById('docs-new-doc-area').style.background = '';
+  }
+
+  // POST /api/documents/upload  (multipart/form-data)
+  async function docs_uploadNewDoc() {
+    const type = document.getElementById('docs-new-doc-type').value;
+    const term = document.getElementById('docs-new-doc-term').value;
+    const file = document.getElementById('docs-new-doc-file').files[0];
+    if (!type || !file) { alert('Please select a document type and file.'); return; }
+    const fd = new FormData();
+    fd.append('document_type', type);
+    fd.append('academic_term', term);
+    fd.append('file', file);
+    try {
+      const res = await fetch('/api/documents/upload', { method: 'POST', body: fd });
+      if (!res.ok) throw new Error();
+      docs_showToast('Document uploaded successfully!', 'success');
+      docs_clearNewDoc();
+      document.getElementById('docs-new-doc-type').value = '';
+      document.getElementById('docs-new-doc-term').value = '';
+    } catch {
+      docs_showToast('Upload failed. Please try again.', 'error');
+    }
+  }
+
+  // GET /api/documents/:id/view
+  function docs_viewDoc(docId) {
+    window.open(`/api/documents/${docId}/view`, '_blank');
+  }
+
+  // GET /api/documents/:id/download
+  function docs_downloadDoc(docId) {
+    window.location.href = `/api/documents/${docId}/download`;
+  }
+
+  // POST /api/documents/:id/replace  (multipart/form-data)
+  function docs_replaceDoc(docId) {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = '.pdf,.jpg,.jpeg,.png';
+    input.onchange = async () => {
+      const file = input.files[0];
+      if (!file) return;
+      const fd = new FormData();
+      fd.append('file', file);
+      try {
+        const res = await fetch(`/api/documents/${docId}/replace`, { method: 'POST', body: fd });
+        if (!res.ok) throw new Error();
+        docs_showToast('Document replaced successfully!', 'success');
+      } catch {
+        docs_showToast('Replace failed. Please try again.', 'error');
+      }
+    };
+    input.click();
+  }
+
+  function docs_showToast(msg, type='success') {
+    const tc = document.getElementById('docs-tc');
+    const t  = document.createElement('div');
+    t.className = 'toast ' + type;
+    t.innerHTML = `<span>${type==='success'?'✅':'❌'}</span><span>${msg}</span>`;
+    tc.appendChild(t);
+    setTimeout(() => t.remove(), 4000);
+  }
+</script>
+
+</section>
+
+<section id="page-notifications" class="spa-section" data-spa style="display:none;">
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="navbar-brand"><div class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div><div class="brand-text">Iskolarly<span class="sub">Student Portal</span></div></a>
+    <div class="navbar-user"><span class="user-name">{{student.name}}</span><div class="user-avatar">M</div></div>
+  </div>
+</nav>
+<div class="dashboard-layout">
+<aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Main</div>
+      <a href="Portal.html#dashboard" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-icon lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>Dashboard</a>
+      <a href="#notifications" class="sidebar-link active"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-icon lucide-bell"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg></span>Notifications<span class="badge-count">{{notifications.unreadCount}}</span></a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Scholarship</div>
+      <a href="#application" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-pen-icon lucide-notebook-pen"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg></span>Apply for Scholarship</a>
+      <a href="Portal.html#renewal" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-icon lucide-rotate-ccw"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>Renewal & Compliance</a>
+      <a href="#documents" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-icon lucide-folder"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>My Documents</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-label">Account</div>
+      <a href="Portal.html#profile" class="sidebar-link"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-user-icon lucide-square-user"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></span>My Profile</a>
+      <a href="Authentication.html#login" class="sidebar-link" onclick="return confirm('Are you sure you want to log out?')"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-door-open-icon lucide-door-open"><path d="M11 20H2"/><path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z"/><path d="M11 4H8a2 2 0 0 0-2 2v14"/><path d="M14 12h.01"/><path d="M22 20h-3"/></svg></span>Log Out</a>
+    </div>
+  </aside>
+  <main class="main-content">
+    <div class="page-hero" style="margin:-32px -32px 32px;border-radius:0;padding:36px 32px 32px;">
+      <div class="eyebrow">Inbox</div>
+      <h1 style="font-size:1.8rem;">Notifications</h1>
+      <p>Updates about your application status, document requests, and scholarship reminders.</p>
+    </div>
+
+    <div class="flex justify-between items-center mb-16 wrap gap-12">
+      <div class="tabs" style="margin-bottom:0;border:none;">
+        <button class="tab-btn active" onclick="notif_filterNotif(this,'all')">All <span class="badge badge-new" style="margin-left:4px;">{{notifications.totalCount}}</span></button>
+        <button class="tab-btn" onclick="notif_filterNotif(this,'unread')">Unread <span class="badge badge-new" style="margin-left:4px;">{{notifications.unreadCount}}</span></button>
+        <button class="tab-btn" onclick="notif_filterNotif(this,'system')">System</button>
+        <button class="tab-btn" onclick="notif_filterNotif(this,'action')">Action Required</button>
+      </div>
+      <button class="btn btn-sm btn-outline" onclick="notif_markAllRead()">✓ Mark All as Read</button>
+    </div>
+
+    <div class="card">
+      <div id="notif-notif-list" style="display:flex;flex-direction:column;">
+
+        <!-- Unread notification -->
+        <div class="notif-item" data-type="action" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);background:rgba(26,50,96,.03);">
+          <div style="width:42px;height:42px;background:var(--warn-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div>
+                <div class="flex items-center gap-8"><strong style="font-size:.9rem;">Renewal Deadline Reminder</strong><span class="notif-dot"></span></div>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;line-height:1.6;">Your renewal requirements for 2nd Semester AY 2025–2026 are due on {{notifications.renewalDeadline}}. You have submitted 2 of 5 required documents. Please complete your submission to avoid interruption of your scholarship.</p>
+                <a href="Portal.html#renewal" class="btn btn-sm" style="background:var(--warn);color:var(--white);border-color:var(--warn);margin-top:10px;">Submit Now →</a>
+              </div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">2 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="notif-item" data-type="action" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);background:rgba(26,50,96,.03);">
+          <div style="width:42px;height:42px;background:var(--danger-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-alert-icon lucide-circle-alert"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div>
+                <div class="flex items-center gap-8"><strong style="font-size:.9rem;">Document Flagged: Action Required</strong><span class="notif-dot"></span></div>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">Your <strong>Government-Issued ID</strong> has been flagged by the reviewer. Reason: <em>"Image is blurry and illegible."</em> Please upload a clearer version at your earliest convenience.</p>
+                <a href="#documents" class="btn btn-sm btn-danger" style="margin-top:10px;">Replace Document →</a>
+              </div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[2].date}}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="notif-item" data-type="system" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);background:rgba(26,50,96,.03);">
+          <div style="width:42px;height:42px;background:var(--info-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone-icon lucide-megaphone"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"/><path d="M8 6v8"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div>
+                <div class="flex items-center gap-8"><strong style="font-size:.9rem;">New Scholarship Program Available</strong><span class="notif-dot"></span></div>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">A new scholarship program, the <strong>{{newScholarship.name}}</strong>, is now open for applications. You may be eligible. Application deadline: {{newScholarship.deadline}}.</p>
+                <a href="#application" class="btn btn-sm btn-outline" style="margin-top:10px;">View & Apply →</a>
+              </div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[3].date}}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Read notifications -->
+        <div class="notif-item" data-type="system" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);">
+          <div style="width:42px;height:42px;background:var(--success-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-check-icon lucide-badge-check"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div><strong style="font-size:.9rem;">Application Approved</strong>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">Congratulations! Your application for the <strong>{{scholarship.program}}</strong> (Reference: {{application.id}}) has been approved. You are now officially a Iskolarly scholar. Welcome to the program!</p></div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[0].date}}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="notif-item" data-type="system" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);">
+          <div style="width:42px;height:42px;background:var(--info-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search-icon lucide-search"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div><strong style="font-size:.9rem;">Application Under Evaluation</strong>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">Your application {{application.id}} has passed initial verification and is now under evaluation by the scholarship committee. You will be notified once a decision is made.</p></div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[1].date}}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="notif-item" data-type="system" style="display:flex;gap:16px;padding:20px;border-bottom:1px solid var(--border);">
+          <div style="width:42px;height:42px;background:var(--info-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check-icon lucide-clipboard-check"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div><strong style="font-size:.9rem;">Documents Verified</strong>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">Your submitted documents for application {{application.id}} have been reviewed and verified by our staff. Your application will now proceed to the evaluation stage.</p></div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[2].date}}</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="notif-item" data-type="system" style="display:flex;gap:16px;padding:20px;">
+          <div style="width:42px;height:42px;background:var(--success-bg);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inbox-icon lucide-inbox"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></div>
+          <div style="flex:1;">
+            <div class="flex justify-between items-start gap-8">
+              <div><strong style="font-size:.9rem;">Application Received</strong>
+                <p style="font-size:.85rem;color:var(--muted);margin-top:4px;">Your scholarship application for the {{scholarship.program}} has been successfully received. Reference number: {{application.id}}. Our team will begin reviewing your documents within 2–3 business days.</p></div>
+              <span style="font-size:.75rem;color:var(--muted);white-space:nowrap;">{{notifications.items[4].date}}</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="pagination mt-16">
+      <span class="pagination-info">Showing {{notifications.showing}} of {{notifications.totalCount}} notifications</span>
+      <div class="pagination-btns">
+        <button class="page-btn" disabled>‹</button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn" disabled>›</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+  function notif_filterNotif(btn, type) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.notif-item').forEach(item => {
+      if (type === 'all') item.style.display = 'flex';
+      else if (type === 'unread') item.style.display = item.querySelector('.notif-dot') ? 'flex' : 'none';
+      else item.style.display = item.dataset.type === type ? 'flex' : 'none';
+    });
+  }
+  function notif_markAllRead() {
+    document.querySelectorAll('.notif-dot').forEach(d => d.remove());
+    document.querySelectorAll('.notif-item').forEach(i => i.style.background = '');
+  }
+</script>
+
+</section>
+
+<script>
+  // ---- Iskolarly mini-router ----
+  // One HTML file standing in for 3 routes: #application, #documents, #notifications
+  // Each <section data-spa> is a former standalone page. IDs and functions inside
+  // were prefixed (app_ / docs_ / notif_) during the merge so they don't collide.
+  function spaNavigate(page) {
+    document.querySelectorAll('.spa-section').forEach(s => s.style.display = 'none');
+    const el = document.getElementById('page-' + page);
+    if (el) el.style.display = 'block';
+    window.scrollTo({ top: 0 });
+  }
+  function spaRouteFromHash() {
+    const page = (location.hash || '#application').slice(1);
+    spaNavigate(page);
+  }
+  window.addEventListener('hashchange', spaRouteFromHash);
+  document.addEventListener('DOMContentLoaded', spaRouteFromHash);
+</script>
+</body>
+</html>

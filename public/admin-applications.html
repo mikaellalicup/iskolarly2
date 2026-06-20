@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Iskolarly - Admin Applications</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --maroon: #520003;
+            --header: #5E0006;
+            --gold: #EBB11F;
+            --bg: #ECECEC;
+            --white: #FCFFFD;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Bricolage Grotesque', sans-serif
+        }
+
+        body {
+            background: #1f1f1f
+        }
+
+        .navbar {
+            height: 78px;
+            background: var(--header);
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 28px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px
+        }
+
+        .brand-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: #9B5C5C;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white
+        }
+
+        .brand-title {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1
+        }
+
+        .brand-sub {
+            font-size: 12px
+        }
+
+        .user {
+            display: flex;
+            align-items: center;
+            gap: 20px
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--gold);
+            color: #360D0E;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700
+        }
+
+        .layout {
+            display: flex
+        }
+
+        .sidebar {
+            width: 220px;
+            background: var(--maroon);
+            min-height: calc(100vh - 78px)
+        }
+
+        .section {
+            padding: 70px 26px 10px;
+            color: #b7b7b7;
+            font-size: 11px;
+            font-weight: 700
+        }
+
+        .section.system {
+            padding-top: 35px
+        }
+
+        .link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 26px;
+            color: white;
+            text-decoration: none;
+            font-size: 15px
+        }
+
+        .link svg {
+            width: 20px;
+            height: 20px
+        }
+
+        .link.active {
+            background: #7A4415;
+            border-left: 4px solid var(--gold)
+        }
+
+        .content {
+            flex: 1;
+            background: var(--bg);
+            padding: 28px 24px
+        }
+
+        .panel {
+            background: var(--maroon);
+            border-radius: 22px;
+            padding: 24px;
+            color: white
+        }
+
+        .panel-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .panel-title {
+            font-size: 24px;
+            font-weight: 700
+        }
+
+        .badges {
+            margin-top: 12px
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-right: 6px
+        }
+
+        .approved {
+            background: #4C8F45
+        }
+
+        .pending {
+            background: #9B6B0B
+        }
+
+        .rejected {
+            background: #A92C2C
+        }
+
+        .search {
+            display: flex;
+            gap: 8px
+        }
+
+        .search input {
+            width: 380px;
+            height: 34px;
+            border: none;
+            border-radius: 10px;
+            padding: 0 14px
+        }
+
+        .search button {
+            width: 105px;
+            height: 34px;
+            border: none;
+            border-radius: 10px;
+            background: #8B0000;
+            color: #fff;
+            font-weight: 600
+        }
+
+        .toolbar {
+            font-size: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 14px 0
+        }
+
+        .download {
+            font-size: 14px;
+            width: 138px;
+            height: 34px;
+            border: none;
+            border-radius: 10px;
+            background: #520003;
+            color: #fff;
+            font-weight: 600;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+
+            cursor: pointer;
+        }
+
+        .download svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .table-card {
+            background: #FCFFFD;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .08), 0 8px 16px rgba(0, 0, 0, .08)
+        }
+
+        .header,
+        .row {
+            display: grid;
+            grid-template-columns:
+                15% 18% 10% 10% 16% 10% 8% 13%;
+        }
+
+        .header {
+            border-bottom: 1px solid #c8c8c8;
+            padding: 0 20px 16px;
+            margin-bottom: 16px;
+            font-size: 15px;
+            font-weight: 700;
+            color: #333
+        }
+
+        .row {
+            background: #E8E8E8;
+            border-radius: 12px;
+            height: 56px;
+            align-items: center;
+            padding: 0 22px;
+            margin-bottom: 10px;
+            color: #777;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .application-details {
+            flex: 1;
+            padding: 24px 22px;
+        }
+
+        .applicant-card {
+            background: #f8f8f8;
+            border: none;
+            border-radius: 18px;
+            box-shadow: 0 2px 3px rgba(0, 0, 0, .15);
+            padding: 18px;
+        }
+
+        .card-top {
+            display: grid;
+            grid-template-columns: 55% 45%;
+            align-items: center;
+            border-bottom: 1px solid #bdbdbd;
+            padding-bottom: 12px;
+            margin-bottom: 8px;
+        }
+
+        .card-top .section-title:first-child {
+            justify-self: start;
+        }
+
+        .card-top .section-title:last-child {
+            justify-self: center;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .info-row {
+            height: 32px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #d8d8d8;
+            color: #7f7f7f;
+            font-weight: 600;
+        }
+
+        .history-divider {
+            border: none;
+            border-top: 1px solid #bdbdbd;
+            margin: 12px 10px 12px 10px;
+        }
+
+        .history-actions {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 18px;
+        }
+
+        .sort-btn {
+            background: none;
+            border: none;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            color: var(--maroon);
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .history-card {
+            background: #e8e8e8;
+            border-radius: 12px;
+            padding: 18px 35px;
+            display: grid;
+            grid-template-columns: 1.2fr 1.2fr 1fr 1fr;
+            margin-bottom: 14px;
+        }
+
+        .label {
+            color: #8a8a8a;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .value {
+            font-weight: 700;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+<div class="navbar">
+<div class="brand">
+<div class="brand-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+<path d="M22 10v6"></path>
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+</svg>
+</div>
+<div>
+<div class="brand-title">Iskolarly</div>
+<div class="brand-sub">Admin Portal</div>
+</div>
+</div>
+<div class="user"><span>Administrator</span><strong>Admin</strong>
+<div class="avatar">A</div>
+</div>
+</div>
+<div class="layout">
+<div class="sidebar">
+<div class="section">OVERVIEW</div>
+<a class="link" href="admin-dashboard.html"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+<path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+</svg>Dashboard</a>
+<a class="link active" href="admin-applications.html"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="4" rx="1" width="8" x="8" y="2"></rect>
+<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+<path d="M12 11h4"></path>
+<path d="M12 16h4"></path>
+<path d="M8 11h.01"></path>
+<path d="M8 16h.01"></path>
+</svg>Applications</a>
+<a class="link" href="admin-notifications.html"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M10.268 21a2 2 0 0 0 3.464 0"></path>
+<path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path>
+</svg>Notifications</a>
+<a class="link" href="admin-school-year.html"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="18" rx="2" width="18" x="3" y="3"></rect>
+<path d="M7 7v10"></path>
+<path d="M11 7v10"></path>
+<path d="m15 7 2 10"></path>
+</svg>School Year</a>
+<div class="section system">SYSTEM</div>
+<a class="link" href="trash.html"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M3 6h18"></path>
+<path d="M8 6V4h8v2"></path>
+<path d="M19 6l-1 14H6L5 6"></path>
+<path d="M10 11v6"></path>
+<path d="M14 11v6"></path>
+</svg>Trash</a>
+</div>
+<div class="content">
+<div class="spa-view" id="view-applications"><div class="content">
+<div class="panel">
+<div class="panel-top">
+<div>
+<div class="panel-title">Total Applications</div>
+<div class="badges">
+<span class="badge approved">Approved</span>
+<span class="badge pending">Pending</span>
+<span class="badge rejected">Rejected</span>
+</div>
+</div>
+<div class="search">
+<input placeholder="Type here..."/>
+<button>Search</button>
+</div>
+</div>
+</div>
+<div class="toolbar">
+<div>☰ Sort</div>
+<button class="download">
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 15V3"></path>
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+<path d="m7 10 5 5 5-5"></path>
+</svg>
+                    Download
+                </button>
+</div>
+<div class="table-card">
+<div class="header">
+<div>NAME</div>
+<div>EMAIL ADDRESS</div>
+<div>SCHOOL</div>
+<div>YEAR LEVEL</div>
+<div>SCHOLARSHIP TYPE</div>
+<div>FILE ATTACHED</div>
+<div>STATUS</div>
+<div>REMARKS</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+<div class="row">
+<div>Full Name</div>
+<div>you@mail.com</div>
+<div></div>
+<div></div>
+<div></div>
+<div>PDF</div>
+<div>STATUS</div>
+<div>COMMENT</div>
+</div>
+</div>
+</div></div>
+<div class="spa-view" id="view-applicant" style="display:none"><div class="application-details">
+<div class="applicant-card">
+<div class="card-top">
+<div class="section-title">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+<circle cx="12" cy="7" r="4"></circle>
+</svg>
+
+                            APPLICANT INFO
+
+                        </div>
+<div class="section-title">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="10"></circle>
+<line x1="12" x2="12" y1="16" y2="12"></line>
+<line x1="12" x2="12.01" y1="8" y2="8"></line>
+</svg>
+
+                            CURRENT STATUS
+
+                        </div>
+</div>
+<div class="info-list">
+<div class="info-row">Name :</div>
+<div class="info-row">Age :</div>
+<div class="info-row">Gender :</div>
+<div class="info-row">School :</div>
+<div class="info-row">Year Level :</div>
+<div class="info-row">Scholarship Type :</div>
+</div>
+</div>
+<hr class="history-divider"/>
+<div class="history-actions">
+<button class="sort-btn">
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 5h10"></path>
+<path d="M11 9h7"></path>
+<path d="M11 13h4"></path>
+<path d="m3 17 3 3 3-3"></path>
+<path d="M6 4v16"></path>
+</svg>
+
+                        Sort
+
+                    </button>
+</div>
+<div class="history-card">
+<div>
+<div class="label">SCHOOL YEAR</div>
+<div class="value">2021-2022</div>
+</div>
+<div>
+<div class="label">SEMESTER</div>
+<div class="value">1ST SEMESTER</div>
+</div>
+<div>
+<div class="label">DATE</div>
+<div class="value">MM / DD / YYYY</div>
+</div>
+<div>
+<div class="label">STATUS</div>
+<div class="value">DISBURSED</div>
+</div>
+</div>
+<div class="history-card">
+<div>
+<div class="label">SCHOOL YEAR</div>
+<div class="value">2021-2022</div>
+</div>
+<div>
+<div class="label">SEMESTER</div>
+<div class="value">1ST SEMESTER</div>
+</div>
+<div>
+<div class="label">DATE</div>
+<div class="value">MM / DD / YYYY</div>
+</div>
+<div>
+<div class="label">STATUS</div>
+<div class="value">REJECTED</div>
+</div>
+</div>
+</div></div>
+<div class="spa-view" id="view-records" style="display:none"><div class="application-details">
+<style>
+                    .records-header {
+                        background: #520003;
+                        color: #fff;
+                        border-radius: 22px;
+                        padding: 18px 34px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        margin: 14px 8px 18px 8px;
+                        font-weight: 700
+                    }
+
+                    .status-badge {
+                        background: #5f8f2f;
+                        color: #d9ffd0;
+                        padding: 8px 14px;
+                        border-radius: 10px
+                    }
+
+                    .records-divider {
+                        border: none;
+                        border-top: 1px solid #bdbdbd;
+                        margin: 0 14px 24px
+                    }
+
+                    .records-card {
+                        background: #f8f8f8;
+                        border-radius: 18px;
+                        box-shadow: 0 2px 3px rgba(0, 0, 0, .15);
+                        padding: 14px 20px;
+                        min-height: 450px
+                    }
+
+                    .records-head {
+                        display: grid;
+                        grid-template-columns: 1.2fr 1.2fr auto;
+                        align-items: center;
+                        padding-bottom: 10px;
+                        border-bottom: 1px solid #aaa;
+                        color: #8a8a8a;
+                        font-weight: 700
+                    }
+
+                    .download-btn {
+                        border: 2px solid #9a9a9a;
+                        border-radius: 10px;
+                        padding: 6px 16px;
+                        background: #fff;
+                        display: flex;
+                        align-items: center;
+                        gap: 8px
+                    }
+
+                    .file-row {
+                        display: grid;
+                        grid-template-columns: 1.2fr 1.2fr;
+                        padding: 8px 12px;
+                        border-bottom: 1px solid #ececec;
+                        color: #8a8a8a
+                    }
+                </style>
+<div class="records-header">
+<div style="font-size:18px">RECORDS</div>
+<div style="display:flex;align-items:center;gap:18px;font-size:18px">
+<span>STATUS :</span>
+<div class="status-badge">Approved</div>
+</div>
+</div>
+<hr class="records-divider"/>
+<div class="records-card">
+<div class="records-head">
+<div style="display:flex;align-items:center;gap:8px;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"></path>
+</svg>
+                            FILES
+                        </div>
+<div style="display:flex;align-items:center;gap:8px;">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2v2"></path>
+<path d="M15.726 21.01A2 2 0 0 1 14 22H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2"></path>
+<path d="M18 2v2"></path>
+<path d="M2 13h2"></path>
+<path d="M8 8h14"></path>
+<rect height="14" rx="2" width="14" x="8" y="3"></rect>
+</svg>
+                            DATE SUBMITTED
+                        </div>
+<div class="download-btn">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 15V3"></path>
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+<path d="m7 10 5 5 5-5"></path>
+</svg>
+
+                            DOWNLOAD
+
+                        </div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+<div class="file-row">
+<div>Pdf file</div>
+<div>MM / DD / YYY</div>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<script>
+function showView(id){
+document.querySelectorAll('.spa-view').forEach(v=>v.style.display='none');
+document.getElementById(id).style.display='block';
+}
+document.querySelectorAll('#view-applications .row').forEach(r=>{
+r.style.cursor='pointer';
+r.onclick=()=>showView('view-applicant');
+});
+let b=document.createElement('button');
+b.className='download';
+b.textContent='View Records';
+b.onclick=()=>showView('view-records');
+let ad=document.querySelector('#view-applicant .application-details')||document.querySelector('#view-applicant');
+ad.appendChild(b);
+let back1=document.createElement('button');
+back1.className='download';
+back1.textContent='Back';
+back1.onclick=()=>showView('view-applications');
+document.querySelector('#view-records').appendChild(back1);
+</script></body>
+</html>

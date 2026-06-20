@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account | Iskolarly</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <style>
+    #register-err-middlename, #register-err-fathername, #register-err-fatherocc, #register-err-mothername, #register-err-motherocc,
+    #register-err-phone, #register-err-email, #register-err-addr-street, #register-err-addr-barangay,
+    #register-err-addr-municipality, #register-err-addr-province, #register-err-addr-zip, #err-studentid,
+    #register-err-course, #register-err-gpa, #register-err-units, #register-err-lastname, #register-err-firstname,
+    #register-err-dob {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<section id="page-login" class="spa-section" data-spa>
+
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="" class="navbar-brand">
+      <div class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
+      <div class="brand-text">Iskolarly</div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="Index.html#home">← Back to Home</a></li>
+      <li><a href="#admin">Admin Portal</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div style="min-height:calc(100vh - 64px);display:grid;grid-template-columns:1fr 1fr;">
+
+  <!-- Left Panel -->
+  <div style="background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:64px 56px;position:relative;overflow:hidden;">
+    <div style="position:absolute;top:-80px;right:-80px;width:280px;height:280px;background:rgba(201,168,76,.1);border-radius:50%;"></div>
+    <div style="position:absolute;bottom:-60px;left:20%;width:180px;height:180px;background:rgba(201,168,76,.06);border-radius:50%;"></div>
+    <div style="font-size:3rem;margin-bottom:24px;position:relative;z-index:1;"></div>
+    <h2 style="color:var(--white);font-size:2rem;margin-bottom:14px;position:relative;z-index:1;">Welcome Back, Scholar.</h2>
+    <p style="color:rgba(255,255,255,.65);font-size:.95rem;line-height:1.7;max-width:360px;margin-bottom:40px;position:relative;z-index:1;">Access your application dashboard, track your scholarship status, and manage your academic records.</p>
+    <div style="display:flex;flex-direction:column;gap:16px;position:relative;z-index:1;">
+      <div class="flex items-center gap-12"><div style="width:32px;height:32px;background:rgba(201,168,76,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.9rem;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clipboard-check-icon lucide-clipboard-check"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div><span style="color:rgba(255,255,255,.75);font-size:.875rem;">Track your application in real-time</span></div>
+      <div class="flex items-center gap-12"><div style="width:32px;height:32px;background:rgba(201,168,76,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.9rem;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-pen-icon lucide-folder-pen"><path d="M2 11.5V5a2 2 0 0 1 2-2h3.9c.7 0 1.3.3 1.7.9l.8 1.2c.4.6 1 .9 1.7.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9.5"/><path d="M11.378 13.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg></div><span style="color:rgba(255,255,255,.75);font-size:.875rem;">Upload and manage required documents</span></div>
+      <div class="flex items-center gap-12"><div style="width:32px;height:32px;background:rgba(201,168,76,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.9rem;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell-ring-icon lucide-bell-ring"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M22 8c0-2.3-.8-4.3-2-6"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/><path d="M4 2C2.8 3.7 2 5.7 2 8"/></svg></div><span style="color:rgba(255,255,255,.75);font-size:.875rem;">Receive instant status notifications</span></div>
+      <div class="flex items-center gap-12"><div style="width:32px;height:32px;background:rgba(201,168,76,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.9rem;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw-icon lucide-rotate-ccw"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></div><span style="color:rgba(255,255,255,.75);font-size:.875rem;">Submit renewal requirements easily</span></div>
+    </div>
+  </div>
+
+  <!-- Right Panel (Form) -->
+  <div style="display:flex;align-items:center;justify-content:center;padding:48px 40px;background:var(--slate);">
+    <div style="width:100%;max-width:420px;">
+      <h1 style="font-size:1.7rem;margin-bottom:6px;">Student Login</h1>
+      <p class="text-muted mb-32">Sign in to access your scholarship dashboard.</p>
+
+      <div class="alert alert-info mb-24" id="login-login-error" style="display:none;">
+        <span class="alert-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+        <div id="login-login-error-msg">Invalid username or password. Please try again.</div>
+      </div>
+
+      <div class="form-group">
+        <label>Username or Email <span class="required">*</span></label>
+        <input type="text" class="form-control" id="login-l-user" placeholder="Enter your username or email" />
+      </div>
+      <div class="form-group">
+        <label>Password <span class="required">*</span></label>
+        <div style="position:relative;">
+          <input type="password" class="form-control" id="login-l-pass" placeholder="Enter your password" style="padding-right:44px;" />
+          <button type="button" onclick="login_togglePass('login-l-pass')" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--muted);display:flex;align-items:center;">
+            <iconify-icon id="login-l-pass-icon" icon="mingcute:eye-close-line" style="font-size:1.1rem;"></iconify-icon>
+          </button>
+        </div>
+        <div class="flex justify-between mt-8">
+          <div class="check-group">
+            <input type="checkbox" id="login-remember" />
+            <label for="login-remember" style="font-weight:400;font-size:.82rem;">Remember me</label>
+          </div>
+          <a href="forgot-password.html" style="font-size:.82rem;color:var(--navy);font-weight:600;">Forgot Password?</a>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-lg w-full mt-8" onclick="login_doLogin()" id="login-login-btn">Log In to My Account</button>
+
+      <div style="display:flex;align-items:center;gap:12px;margin:24px 0;">
+        <hr style="flex:1;border:none;border-top:1px solid var(--border);" />
+        <span style="font-size:.8rem;color:var(--muted);">or</span>
+        <hr style="flex:1;border:none;border-top:1px solid var(--border);" />
+      </div>
+
+      <div class="text-center">
+        <p class="text-muted text-sm mb-8">Don't have an account yet?</p>
+        <a href="#register" class="btn btn-outline w-full">Create an Account</a>
+      </div>
+
+      <hr class="divider" />
+      <div class="text-center">
+        <p style="font-size:.8rem;color:var(--muted);">Are you an Administrator?</p>
+        <a href="#admin" class="btn btn-sm mt-8" style="color:var(--navy);text-decoration:underline;background:none;border:none;padding:0;font-size:.85rem;font-weight:600;">Go to Admin Portal →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="login-toast-container" id="login-toast-container"></div>
+
+<script>
+  function login_togglePass(id) {
+    const el = document.getElementById(id);
+    el.type = el.type === 'password' ? 'text' : 'password';
+    const icon = document.getElementById(id + '-icon');
+    if (icon) {
+      icon.setAttribute('icon', el.type === 'password' ? 'mingcute:eye-close-line' : 'mingcute:eye-line');
+    }
+  }
+
+  function login_showError(msg) {
+    document.getElementById('login-login-error-msg').textContent = msg;
+    document.getElementById('login-login-error').style.display = 'flex';
+  }
+
+  function login_hideError() {
+    document.getElementById('login-login-error').style.display = 'none';
+  }
+
+  async function login_doLogin() {
+    login_hideError();
+    const username    = document.getElementById('login-l-user').value.trim();
+    const password    = document.getElementById('login-l-pass').value;
+    const remember_me = document.getElementById('login-remember').checked;
+    const btn         = document.getElementById('login-login-btn');
+
+    if (!username || !password) {
+      login_showError('Please fill in all required fields.');
+      return;
+    }
+
+    btn.textContent = 'Logging in…';
+    btn.disabled = true;
+
+    try {
+      const res = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username, password, remember_me })
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        login_showError(data.message || 'Invalid username or password. Please try again.');
+        return;
+      }
+
+      window.location.href = 'student-dashboard.html';
+
+    } catch {
+      login_showError('Unable to reach the server. Please try again later.');
+    } finally {
+      btn.textContent = 'Log In to My Account';
+      btn.disabled = false;
+    }
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.closest('#page-login')) login_doLogin(); });
+</script>
+
+</section>
+
+<section id="page-admin" class="spa-section" data-spa style="display:none;">
+
+<div class="admin-portal-wrap">
+
+<div style="text-align:center;margin-bottom:32px;">
+  <a href="Index.html#home" class="navbar-brand" style="justify-content:center;display:inline-flex;">
+    <div class="brand-icon" style="width:48px;height:48px;font-size:1.4rem;"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
+    <div class="brand-text" style="text-align:left;">
+      Iskolarly
+      <span class="sub">Administrator Portal</span>
+    </div>
+  </a>
+</div>
+
+<div class="card admin-portal-card" style="width:100%;max-width:440px;">
+  <div style="text-align:center;margin-bottom:24px;">
+    <div style="width:56px;height:56px;background:var(--navy);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin:0 auto 14px;"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock-keyhole-icon lucide-lock-keyhole"><circle cx="12" cy="16" r="1"/><rect x="3" y="10" width="18" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg></div>
+    <h2 style="font-size:1.4rem;margin-bottom:4px;">Admin Sign In</h2>
+  </div>
+
+  <div class="form-group">
+    <label>Administrator ID <span class="required">*</span></label>
+    <input type="text" class="form-control" id="admin-a-id" placeholder="Enter your admin ID" />
+  </div>
+  <div class="form-group">
+    <label>Password <span class="required">*</span></label>
+    <div style="position:relative;">
+      <input type="password" class="form-control" id="admin-a-pass" placeholder="Enter your password" style="padding-right:44px;" />
+      <button type="button" onclick="admin_togglePass('admin-a-pass')" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--muted);">👁</button>
+    </div>
+  </div>
+  <div class="form-group">
+    <label>Role <span class="required">*</span></label>
+    <select class="form-control" id="admin-a-role">
+      <option value="">Select your role</option>
+      <option>Administrator</option>
+      <option>Super Administrator</option>
+    </select>
+  </div>
+
+  <div id="admin-login-error" style="display:none;background:#fee2e2;color:#991b1b;border:1px solid #fca5a5;border-radius:var(--radius);padding:12px 14px;font-size:.875rem;margin-top:8px;"></div>
+
+  <button class="btn btn-primary btn-lg w-full mt-8" onclick="admin_adminLogin()" id="admin-admin-login-btn">Sign In to Admin Portal</button>
+
+  <hr class="divider" />
+  <div class="text-center">
+    <a href="#login" style="font-size:.85rem;color:var(--muted);">← Back to Student Log in</a>
+  </div>
+</div>
+
+<div class="toast-container" id="admin-tc"></div>
+
+<p style="color:rgba(255,255,255,.3);font-size:.75rem;margin-top:32px;text-align:center;">
+  © 2025 Iskolarly. All rights reserved. Built for AY 2025–2026.<br>
+  <a href="Index.html#privacy" style="color:rgba(255,255,255,.35);">Privacy Policy</a> · <a href="Index.html#terms" style="color:rgba(255,255,255,.35);">Terms</a>
+</p>
+
+</div>
+
+<script>
+  function admin_togglePass(id) {
+    const el = document.getElementById(id);
+    el.type = el.type === 'password' ? 'text' : 'password';
+  }
+
+  function admin_showError(msg) {
+    const el = document.getElementById('admin-login-error');
+    el.textContent = msg;
+    el.style.display = 'block';
+  }
+
+  function admin_hideError() {
+    document.getElementById('admin-login-error').style.display = 'none';
+  }
+
+  function admin_showToast(msg, type = 'success') {
+    const tc = document.getElementById('admin-tc');
+    const t  = document.createElement('div');
+    t.className = 'toast ' + type;
+    t.innerHTML = `<span>${type === 'success' ? '✅' : '❌'}</span><span>${msg}</span>`;
+    tc.appendChild(t);
+    setTimeout(() => t.remove(), 3500);
+  }
+
+  async function admin_adminLogin() {
+    admin_hideError();
+    const admin_id = document.getElementById('admin-a-id').value.trim();
+    const password = document.getElementById('admin-a-pass').value;
+    const role     = document.getElementById('admin-a-role').value;
+
+    if (!admin_id || !password || !role) {
+      admin_showError('Please complete all fields.');
+      return;
+    }
+
+    const btn = document.getElementById('admin-admin-login-btn');
+    btn.textContent = 'Signing in…';
+    btn.disabled = true;
+
+    try {
+      const res = await fetch('/api/auth/admin-login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: admin_id, password })
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        admin_showError(data.message || 'Invalid credentials. Please try again.');
+        return;
+      }
+
+      admin_showToast('Login successful! Redirecting…', 'success');
+      setTimeout(() => { window.location.href = 'admin-dashboard.html'; }, 1000);
+
+    } catch {
+      admin_showError('Unable to connect to the server. Please try again later.');
+    } finally {
+      btn.textContent = 'Sign In to Admin Portal';
+      btn.disabled = false;
+    }
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.closest('#page-admin')) admin_adminLogin(); });
+</script>
+
+</section>
+
+<section id="page-register" class="spa-section" data-spa style="display:none;">
+
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="" class="navbar-brand">
+      <div class="brand-icon"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap-icon lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></div>
+      <div class="brand-text">Iskolarly</div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="Index.html#home">← Back to Home</a></li>
+      <li><a href="#login">Already have an account? Log In</a></li>
+    </ul>
+  </div>
+</nav>
+
+<form id="register-register-form" novalidate onsubmit="return false;">
+<div style="min-height:calc(100vh - 64px);display:flex;align-items:flex-start;justify-content:center;padding:48px 24px;background:var(--slate);">
+  <div style="width:100%;max-width:760px;">
+
+    <!-- Header -->
+    <div class="text-center mb-32">
+      <div style="width:60px;height:60px;background:var(--navy);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 16px;"><svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="#FCFFFD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-notebook-pen-icon lucide-notebook-pen"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></svg></div>
+      <h1 style="font-size:1.8rem;margin-bottom:6px;">Create Your Account</h1>
+      <p class="text-muted"></p>
+    </div>
+
+    <!-- Progress Steps -->
+    <div style="display:flex;gap:0;margin-bottom:36px;" id="register-reg-steps">
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle active" id="register-sc1">1</div>
+        <span class="step-label active">Personal Info</span>
+      </div>
+      <div class="step-line" id="register-sl1"></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle" id="register-sc2">2</div>
+        <span class="step-label">Account Setup</span>
+      </div>
+      <div class="step-line" id="register-sl2"></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+        <div class="step-circle" id="register-sc3">3</div>
+        <span class="step-label">Review & Submit</span>
+      </div>
+    </div>
+
+    <!-- STEP 1: Personal Info -->
+    <div class="card" id="register-step1">
+      <div class="card-header">
+        <h2>Personal Information</h2>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Last Name <span class="required">*</span></label>
+          <input type="text" class="form-control" id="register-r-lastname" name="last_name" placeholder="e.g. Santos" maxlength="60" oninput="register_validateNameField(this)" />
+          <span class="form-error" id="register-err-lastname">Last name is required.</span>
+        </div>
+        <div class="form-group">
+          <label>First Name <span class="required">*</span></label>
+          <input type="text" class="form-control" id="register-r-firstname" name="first_name" placeholder="e.g. Maria" maxlength="60" oninput="register_validateNameField(this)" />
+          <span class="form-error" id="register-err-firstname">First name is required.</span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Middle Name <span class="optional">(optional)</span></label>
+          <input type="text" class="form-control" id="register-r-middlename" name="middle_name" placeholder="e.g. Cruz" maxlength="60" oninput="register_validateNameField(this, true)" />
+          <span class="form-error" id="register-err-middlename">Only letters, spaces, hyphens, and apostrophes allowed.</span>
+        </div>
+        <div class="form-group">
+          <label>Suffix <span class="optional">(optional)</span></label>
+          <select class="form-control" id="register-r-suffix" name="suffix">
+            <option value="">None</option>
+            <option value="Jr.">Jr.</option><option value="Sr.">Sr.</option><option value="II">II</option><option value="III">III</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date of Birth <span class="required">*</span></label>
+          <input type="date" class="form-control" id="register-r-dob" name="date_of_birth" />
+          <span class="form-error" id="register-err-dob">Date of birth is required.</span>
+        </div>
+        <div class="form-group">
+          <label>Sex <span class="required">*</span></label>
+          <select class="form-control" id="register-r-sex" name="sex">
+            <option value="">Select sex</option>
+            <option value="Male">Male</option><option value="Female">Female</option><option value="Prefer not to say">Prefer not to say</option>
+          </select>
+          <span class="form-error">This field is required.</span>
+        </div>
+      </div>
+      <!-- <div class="form-group">
+        <label>Civil Status <span class="required">*</span></label>
+        <select class="form-control" id="register-r-civil">
+          <option value="">Select status</option>
+          <option>Single</option><option>Married</option><option>Widowed</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Nationality <span class="required">*</span></label>
+        <input type="text" class="form-control" id="register-r-nationality" value="Filipino" />
+      </div> -->
+      <div class="form-group">
+        <label>Permanent Address <span class="required">*</span></label>
+        <div class="form-row" style="margin-bottom:8px;display:block;">
+          <div class="form-group" style="margin-bottom:8px;width:100%;">
+            <input type="text" class="form-control" id="register-r-addr-street" name="addr_street" placeholder="House No., Street" maxlength="100" oninput="register_validateAddressField(this)" />
+            <span class="form-error" id="register-err-addr-street">House No. / Street is required.</span>
+          </div>
+        </div>
+        <div class="form-row" style="margin-bottom:8px;">
+          <div class="form-group" style="margin-bottom:8px;">
+            <input type="text" class="form-control" id="register-r-addr-barangay" name="addr_barangay" placeholder="Barangay" maxlength="80" oninput="register_validateAddressField(this)" />
+            <span class="form-error" id="register-err-addr-barangay">Barangay is required.</span>
+          </div>
+          <div class="form-group" style="margin-bottom:8px;">
+            <input type="text" class="form-control" id="register-r-addr-municipality" name="addr_municipality" placeholder="City / Municipality" maxlength="80" oninput="register_validateAddressField(this)" />
+            <span class="form-error" id="register-err-addr-municipality">City / Municipality is required.</span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group" style="margin-bottom:8px;">
+            <input type="text" class="form-control" id="register-r-addr-province" name="addr_province" placeholder="Province" maxlength="80" oninput="register_validateAddressField(this)" />
+            <span class="form-error" id="register-err-addr-province">Province is required.</span>
+          </div>
+          <div class="form-group" style="margin-bottom:8px;">
+            <input type="text" class="form-control" id="register-r-addr-zip" name="addr_zip" placeholder="Zip Code (4 digits)" maxlength="4" oninput="register_validateZip(this)" />
+            <span class="form-error" id="register-err-addr-zip">Zip code must be exactly 4 digits.</span>
+          </div>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Contact Number <span class="required">*</span></label>
+          <input type="tel" class="form-control" id="register-r-phone" name="contact_number" placeholder="09XX-XXX-XXXX" maxlength="13" oninput="register_formatPhone(this)" />
+          <span class="form-error" id="register-err-phone">Valid PH number required (11 digits).</span>
+        </div>
+        <div class="form-group">
+          <label>Email Address <span class="required">*</span></label>
+          <input type="email" class="form-control" id="register-r-email" name="email" placeholder="you@email.com" oninput="register_validateEmail(this)" onblur="register_validateEmail(this)" />
+          <span class="form-error" id="register-err-email">Please enter a valid email address.</span>
+        </div>
+      </div>
+      <div class="flex justify-between mt-24">
+        <div></div>
+        <button type="button" class="btn btn-primary" onclick="register_goToStep(2)">Next: Account Setup →</button>
+      </div>
+    </div>
+
+    <!-- STEP 2: Account Setup -->
+    <div class="card" id="register-step2" style="display:none;">
+      <div class="card-header">
+        <h2>Account Setup</h2>
+      </div>
+      <div class="form-group">
+        <label>Username <span class="required">*</span></label>
+        <input type="text" class="form-control" id="register-r-username" name="username" placeholder="e.g. msantos2021" oninput="register_checkUsername(this)" />
+        <span class="form-hint">4–20 characters. Letters, numbers, underscores only.</span>
+        <div id="register-username-status" style="font-size:.78rem;margin-top:5px;"></div>
+      </div>
+      <div class="form-group">
+        <label>Password <span class="required">*</span></label>
+        <div style="position:relative;">
+          <input type="password" class="form-control" id="register-r-password" name="password" placeholder="Create a strong password" oninput="register_checkPasswordStrength(this); register_checkMatch();" style="padding-right:44px;" />
+          <button type="button" id="register-toggle-pass-btn" onclick="register_toggleBothPasswords()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--muted);display:flex;align-items:center;"><iconify-icon id="register-pass-eye-icon" icon="mingcute:eye-close-line" width="20" height="20"></iconify-icon></button>
+        </div>
+        <div id="register-strength-bar" style="margin-top:8px;display:none;">
+          <div class="progress-bar" style="height:5px;"><div class="progress-fill" id="register-strength-fill" style="width:0%;"></div></div>
+          <span id="register-strength-label" style="font-size:.75rem;color:var(--muted);"></span>
+        </div>
+        <ul style="font-size:.78rem;color:var(--muted);margin-top:8px;padding-left:16px;line-height:1.9;">
+          <li id="register-pc-len">At least 8 characters</li>
+          <li id="register-pc-upper">At least one uppercase letter</li>
+          <li id="register-pc-num">At least one number</li>
+          <li id="register-pc-special">At least one special character</li>
+        </ul>
+      </div>
+      <div class="form-group">
+        <label>Confirm Password <span class="required">*</span></label>
+        <div style="position:relative;">
+          <input type="password" class="form-control" id="register-r-confirm" name="password_confirm" placeholder="Re-enter your password" oninput="register_checkMatch()" style="padding-right:44px;" />
+          <button type="button" id="register-toggle-confirm-btn" onclick="register_toggleBothPasswords()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--muted);display:flex;align-items:center;"><iconify-icon id="register-confirm-eye-icon" icon="mingcute:eye-close-line" width="20" height="20"></iconify-icon></button>
+        </div>
+        <div id="register-match-status" style="font-size:.78rem;margin-top:5px;"></div>
+      </div>
+      <hr class="divider" />
+      <div class="form-group">
+        <div class="check-group">
+          <input type="checkbox" id="register-r-terms" name="agree_terms" value="1" />
+          <label for="register-r-terms">I have read and agree to the <button type="button" onclick="register_openLegalModal('terms')" style="background:none;border:none;padding:0;color:var(--navy);font-weight:600;cursor:pointer;font-family:inherit;font-size:inherit;text-decoration:underline;">Terms of Service</button> and <button type="button" onclick="register_openLegalModal('privacy')" style="background:none;border:none;padding:0;color:var(--navy);font-weight:600;cursor:pointer;font-family:inherit;font-size:inherit;text-decoration:underline;">Privacy Policy</button> of Iskolarly. <span class="required">*</span></label>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="check-group">
+          <input type="checkbox" id="register-r-data" name="agree_data_privacy" value="1" />
+          <label for="register-r-data">I consent to the collection and processing of my personal data for scholarship evaluation purposes, in compliance with the Data Privacy Act of 2012 (RA 10173). <span class="required">*</span></label>
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="check-group">
+        </div>
+      </div>
+      <div class="flex justify-between mt-24">
+        <button type="button" class="btn btn-outline" onclick="register_goToStep(1)">← Back</button>
+        <button type="button" class="btn btn-primary" onclick="register_goToStep(3)">Next: Review →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3: Review & Submit -->
+    <div class="card" id="register-step3" style="display:none;">
+      <div class="card-header">
+        <h2>Review Your Information</h2>
+      </div>
+      <div class="alert alert-info mb-24">
+        <span class="alert-icon">ℹ️</span>
+        <div>Please review all your details before submitting. You can go back to make corrections.</div>
+      </div>
+      <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:20px;">
+        <h4 style="margin-bottom:14px;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;">Personal Information</h4>
+        <div class="grid-2" style="gap:12px;">
+          <div><span style="font-size:.75rem;color:var(--muted);">Full Name</span><br><strong id="register-rv-name">—</strong></div>
+          <div><span style="font-size:.75rem;color:var(--muted);">Date of Birth</span><br><strong id="register-rv-dob">—</strong></div>
+          <div><span style="font-size:.75rem;color:var(--muted);">Contact</span><br><strong id="register-rv-phone">—</strong></div>
+          <div><span style="font-size:.75rem;color:var(--muted);">Email</span><br><strong id="register-rv-email">—</strong></div>
+        </div>
+      </div>
+      <div style="background:var(--slate);border-radius:var(--radius);padding:20px;margin-bottom:24px;">
+        <h4 style="margin-bottom:14px;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;">Account Details</h4>
+        <div class="grid-2" style="gap:12px;">
+          <div><span style="font-size:.75rem;color:var(--muted);">Username</span><br><strong id="register-rv-username">—</strong></div>
+          <div><span style="font-size:.75rem;color:var(--muted);">Password</span><br><strong>••••••••</strong></div>
+        </div>
+      </div>
+      <div class="flex justify-between mt-8">
+        <button type="button" class="btn btn-outline" onclick="register_goToStep(2)">← Back</button>
+        <button type="button" class="btn btn-gold btn-lg" onclick="register_submitRegistration()">✓ Create My Account</button>
+      </div>
+</div>
+</form>
+
+<!-- Privacy Policy Modal -->
+<div id="register-privacyModal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(34,34,34,.55);backdrop-filter:blur(3px);align-items:center;justify-content:center;padding:24px;">
+  <div style="background:#FCFFFD;border-radius:12px;width:100%;max-width:620px;max-height:85vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.18);">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 28px 16px;border-bottom:1px solid #CBD5E0;flex-shrink:0;">
+      <div>
+        <div style="display:inline-block;background:rgba(201,168,76,.15);color:#B45309;border:1px solid rgba(201,168,76,.3);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border-radius:12px;margin-bottom:6px;">Legal</div>
+        <h2 style="font-size:1.15rem;font-weight:800;color:#360D0E;margin:0;">Privacy Policy</h2>
+      </div>
+      <button type="button" onclick="register_closeLegalModal('privacy')" style="background:none;border:none;cursor:pointer;color:#888888;padding:4px;border-radius:8px;display:flex;align-items:center;justify-content:center;" aria-label="Close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div style="overflow-y:auto;padding:24px 28px;display:flex;flex-direction:column;gap:12px;">
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">1</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">When you sign up, we collect your name, birthday, contact number, email, address, student ID, course, year level, GPA, family background, and income details. We also collect documents you upload and basic session info like your device and browser.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">2</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">We use your information to process your scholarship application, verify eligibility, send you updates and reminders, and let authorized officers review your documents.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">3</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Only you and authorized Iskolarly admins can see your data. We don't sell it or share it with anyone outside the platform, except when the law requires it.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">4</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Your password is encrypted and never stored as plain text. We take reasonable steps to keep your account and data secure. Keep your login credentials private.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">5</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">You have the right to view, correct, or request deletion of your data under the Data Privacy Act of 2012 (RA 10173). Contact us through the platform to do so.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">6</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">We may update this policy from time to time. Continued use of Iskolarly means you accept any changes.</p>
+      </div>
+    </div>
+    <div style="padding:16px 28px;border-top:1px solid #CBD5E0;flex-shrink:0;">
+      <button type="button" onclick="register_closeLegalModal('privacy')" style="width:100%;padding:11px;background:#360D0E;color:#FCFFFD;border:none;border-radius:8px;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Terms of Service Modal -->
+<div id="register-termsModal" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(34,34,34,.55);backdrop-filter:blur(3px);align-items:center;justify-content:center;padding:24px;">
+  <div style="background:#FCFFFD;border-radius:12px;width:100%;max-width:620px;max-height:85vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.18);">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 28px 16px;border-bottom:1px solid #CBD5E0;flex-shrink:0;">
+      <div>
+        <div style="display:inline-block;background:rgba(201,168,76,.15);color:#B45309;border:1px solid rgba(201,168,76,.3);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border-radius:12px;margin-bottom:6px;">Legal</div>
+        <h2 style="font-size:1.15rem;font-weight:800;color:#360D0E;margin:0;">Terms of Use</h2>
+      </div>
+      <button type="button" onclick="register_closeLegalModal('terms')" style="background:none;border:none;cursor:pointer;color:#888888;padding:4px;border-radius:8px;display:flex;align-items:center;justify-content:center;" aria-label="Close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div style="overflow-y:auto;padding:24px 28px;display:flex;flex-direction:column;gap:12px;">
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">1</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Iskolarly is for students applying for scholarships and admins managing them. By signing up, you agree to use the platform only for its intended purpose.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">2</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">You're responsible for keeping your account secure and making sure all the information you provide is accurate and truthful.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">3</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Only upload real, unaltered documents. Submitting fake or falsified files is grounds for immediate disqualification and may lead to legal consequences.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">4</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Active scholars must maintain their GPA, carry the minimum unit load, and submit renewal documents on time. Failing to meet these requirements may affect your scholarship status.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">5</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">Don't try to access other people's accounts, tamper with the system, or upload harmful files. Misuse of the platform will result in suspension or permanent removal of your account.</p>
+      </div>
+      <div style="background:#F4F7F5;border:1px solid #CBD5E0;border-radius:12px;padding:20px 24px;display:flex;gap:16px;align-items:flex-start;">
+        <div style="flex-shrink:0;width:32px;height:32px;background:#360D0E;color:#FCFFFD;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">6</div>
+        <p style="font-size:.875rem;color:#222222;line-height:1.75;">We may update these terms from time to time. Continuing to use Iskolarly after updates means you accept the new terms.</p>
+      </div>
+    </div>
+    <div style="padding:16px 28px;border-top:1px solid #CBD5E0;flex-shrink:0;">
+      <button type="button" onclick="register_closeLegalModal('terms')" style="width:100%;padding:11px;background:#360D0E;color:#FCFFFD;border:none;border-radius:12px;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Success Modal -->
+<div class="modal-overlay" id="register-successModal" style="display:none;">
+  <div class="modal">
+    <div class="modal-body text-center" style="padding:48px 32px;">
+      <div style="font-size:3rem;margin-bottom:16px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-party-popper-icon lucide-party-popper"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></svg></div>
+      <h2 style="font-size:1.5rem;margin-bottom:8px;">Account Created!</h2>
+      <p style="color:var(--muted);margin-bottom:8px;">Your account has been successfully registered.</p>
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:28px;">A verification link has been sent to your email address. Please verify your account before logging in.</p>
+      <a href="#login" class="btn btn-primary btn-lg w-full">Proceed to Login →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  let currentStep = 1;
+
+  function register_goToStep(n) {
+    if (n > currentStep && !register_validateStep(currentStep)) return;
+    document.getElementById('register-step' + currentStep).style.display = 'none';
+    currentStep = n;
+    document.getElementById('register-step' + n).style.display = 'block';
+    register_updateStepIndicators();
+    if (n === 3) register_fillReview();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function register_validateStep(s) {
+    let valid = true;
+    if (s === 1) {
+      // Required name fields
+      ['register-r-lastname', 'register-r-firstname'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el.value.trim() || !register_validateNameField(el)) valid = false;
+      });
+      
+      // DOB validation with age check (15-40)
+      const dob = document.getElementById('register-r-dob');
+      const dobErrEl = document.getElementById('register-err-dob');
+      if (!dob.value) {
+        dob.classList.add('error');
+        if (dobErrEl) { dobErrEl.textContent = 'Date of birth is required.'; dobErrEl.style.display = 'block'; }
+        valid = false;
+      } else {
+        const today = new Date();
+        const birth = new Date(dob.value);
+        const age = today.getFullYear() - birth.getFullYear()
+          - (today < new Date(today.getFullYear(), birth.getMonth(), birth.getDate()) ? 1 : 0);
+
+        if (birth > today) {
+          dob.classList.add('error');
+          if (dobErrEl) { dobErrEl.textContent = 'Date of birth cannot be in the future.'; dobErrEl.style.display = 'block'; }
+          valid = false;
+        } else if (age < 15 || age > 40) {
+          dob.classList.add('error');
+          if (dobErrEl) { dobErrEl.textContent = 'Applicants must be college-age (15–40 years old).'; dobErrEl.style.display = 'block'; }
+          valid = false;
+        } else {
+          dob.classList.remove('error');
+          if (dobErrEl) dobErrEl.style.display = 'none';
+        }
+      }
+      
+      // Email
+      if (!register_validateEmail(document.getElementById('register-r-email'))) valid = false;
+      // Phone
+      const phone = document.getElementById('register-r-phone');
+      const digits = phone.value.replace(/\D/g, '');
+      if (digits.length !== 11 || !digits.startsWith('09')) {
+        phone.classList.add('error');
+        const errEl = document.getElementById('register-err-phone');
+        if (errEl) errEl.style.display = 'block';
+        valid = false;
+      }
+      // Address sub-fields
+      ['register-r-addr-street','register-r-addr-barangay','register-r-addr-municipality','register-r-addr-province'].forEach(id => {
+        const el = document.getElementById(id);
+        if (!el.value.trim()) { el.classList.add('error'); valid = false; }
+      });
+      // Zip
+      const zip = document.getElementById('register-r-addr-zip');
+      if (!/^\d{4}$/.test(zip.value)) {
+        zip.classList.add('error');
+        const errEl = document.getElementById('register-err-addr-zip');
+        if (errEl) errEl.style.display = 'block';
+        valid = false;
+      }
+    }
+    if (s === 2) {
+      const terms = document.getElementById('register-r-terms');
+      const data  = document.getElementById('register-r-data');
+      if (!terms.checked || !data.checked) {
+        alert('You must accept the Terms of Service and Data Privacy Consent to continue.');
+        valid = false;
+      }
+      const p = document.getElementById('register-r-password').value;
+      const c = document.getElementById('register-r-confirm').value;
+      if (p.length < 8 || !/[A-Z]/.test(p) || !/[0-9]/.test(p) || !/[^A-Za-z0-9]/.test(p)) {
+        alert('Password must be at least 8 characters and include an uppercase letter, a number, and a special character.');
+        valid = false;
+      }
+      if (p !== c) { alert('Passwords do not match.'); valid = false; }
+    }
+    return valid;
+  }
+
+  function register_updateStepIndicators() {
+    for (let i = 1; i <= 3; i++) {
+      const circle = document.getElementById('sc'+i);
+      const label  = circle.nextElementSibling;
+      circle.className = 'step-circle';
+      label && label.classList.remove('active','done');
+      if (i < currentStep) { circle.classList.add('done'); circle.textContent = '✓'; if (label) label.classList.add('done'); }
+      else if (i === currentStep) { circle.classList.add('active'); circle.textContent = i; if (label) label.classList.add('active'); }
+      else { circle.textContent = i; }
+    }
+    for (let i = 1; i <= 3; i++) {
+      const line = document.getElementById('sl'+i);
+      if (line) line.className = 'step-line' + (i < currentStep ? ' done' : '');
+    }
+  }
+
+  function register_fillReview() {
+    const get = id => document.getElementById(id)?.value || '—';
+    const middleName = get('register-r-middlename') !== '—' ? ' ' + get('register-r-middlename') : '';
+    document.getElementById('register-rv-name').textContent = [get('register-r-firstname'), middleName, get('register-r-lastname')].join(' ').replace(/\s+/g,' ').trim();
+    document.getElementById('register-rv-dob').textContent  = get('register-r-dob');
+    document.getElementById('register-rv-phone').textContent = get('register-r-phone');
+    document.getElementById('register-rv-email').textContent = get('register-r-email');
+    document.getElementById('register-rv-username').textContent = get('register-r-username');
+  }
+
+  function register_checkUsername(el) {
+    const val = el.value;
+    const ok  = /^[a-zA-Z0-9_]{4,20}$/.test(val);
+    const status = document.getElementById('register-username-status');
+    status.textContent = val ? (ok ? '✓ Username is available.' : '✗ Invalid format.') : '';
+    status.style.color = ok ? 'var(--success)' : 'var(--danger)';
+  }
+
+  function register_checkPasswordStrength(el) {
+    const v = el.value;
+    const checks = [v.length >= 8, /[A-Z]/.test(v), /[0-9]/.test(v), /[^A-Za-z0-9]/.test(v)];
+    const score   = checks.filter(Boolean).length;
+    const labels  = ['', 'Weak', 'Fair', 'Good', 'Strong'];
+    const colors  = ['', 'var(--danger)', 'var(--warn)', '#3A8FD4', 'var(--success)'];
+    const pcts    = ['0%', '25%', '50%', '75%', '100%'];
+    document.getElementById('register-strength-bar').style.display = v ? 'block' : 'none';
+    document.getElementById('register-strength-fill').style.width  = pcts[score];
+    document.getElementById('register-strength-fill').style.background = colors[score];
+    document.getElementById('register-strength-label').textContent = v ? labels[score] : '';
+    ['register-pc-len','register-pc-upper','register-pc-num','register-pc-special'].forEach((id, i) => {
+      document.getElementById(id).style.color = checks[i] ? 'var(--success)' : 'var(--muted)';
+    });
+  }
+
+  function register_checkMatch() {
+    const p = document.getElementById('register-r-password').value;
+    const c = document.getElementById('register-r-confirm').value;
+    const el = document.getElementById('register-match-status');
+    if (!c) { el.textContent = ''; return; }
+    el.textContent = p === c ? '✓ Passwords match.' : '✗ Passwords do not match.';
+    el.style.color = p === c ? 'var(--success)' : 'var(--danger)';
+  }
+
+  // ── Password visibility toggle (both fields, single button) ──────────────
+  let passwordsVisible = false;
+  function register_toggleBothPasswords() {
+    passwordsVisible = !passwordsVisible;
+    const type = passwordsVisible ? 'text' : 'password';
+    const icon = passwordsVisible ? 'mingcute:eye-line' : 'mingcute:eye-close-line';
+    document.getElementById('register-r-password').type = type;
+    document.getElementById('register-r-confirm').type = type;
+    document.getElementById('register-pass-eye-icon').setAttribute('icon', icon);
+    document.getElementById('register-confirm-eye-icon').setAttribute('icon', icon);
+  }
+
+  // ── Name field validation ─────────────────────────────────────────────────
+  // optional=true means validate only if field has content
+  function register_validateNameField(el, optional = false) {
+    const val = el.value;
+    const errId = 'err-' + el.id.replace('r-', '');
+    const errEl = document.getElementById(errId);
+    if (optional && !val.trim()) {
+      el.classList.remove('error');
+      if (errEl) errEl.style.display = 'none';
+      return true;
+    }
+    // Allow letters (including accented), spaces, hyphens, apostrophes, periods (for suffixes like Jr.)
+    const valid = /^[A-Za-zÀ-ÖØ-öø-ÿ\s'\-\.]+$/.test(val) && val.trim().length > 0;
+    el.classList.toggle('error', !valid);
+    if (errEl) {
+      errEl.textContent = val.trim().length === 0 ? (el.id.replace('r-','').replace('name','') + ' name is required.') : 'Only letters, spaces, hyphens, and apostrophes are allowed.';
+      errEl.style.display = valid ? 'none' : 'block';
+    }
+    return valid;
+  }
+
+  // ── Occupation field validation ───────────────────────────────────────────
+  function register_validateOccupationField(el, optional = false) {
+    const val = el.value;
+    const errId = 'err-' + el.id.replace('r-', '');
+    const errEl = document.getElementById(errId);
+    if (optional && !val.trim()) {
+      el.classList.remove('error');
+      if (errEl) errEl.style.display = 'none';
+      return true;
+    }
+    const valid = /^[A-Za-zÀ-ÖØ-öø-ÿ\s'\-\.,\/]+$/.test(val) && val.trim().length > 0;
+    el.classList.toggle('error', !valid);
+    if (errEl) errEl.style.display = valid ? 'none' : 'block';
+    return valid;
+  }
+
+  // ── Phone number formatter: 0900 000 0000 ────────────────────────────────
+  function register_formatPhone(el) {
+    let digits = el.value.replace(/\D/g, '').slice(0, 11);
+    let formatted = digits;
+    if (digits.length > 4 && digits.length <= 7) {
+      formatted = digits.slice(0, 4) + ' ' + digits.slice(4);
+    } else if (digits.length > 7) {
+      formatted = digits.slice(0, 4) + ' ' + digits.slice(4, 7) + ' ' + digits.slice(7);
+    }
+    el.value = formatted;
+    const errEl = document.getElementById('register-err-phone');
+    const valid = digits.length === 11 && digits.startsWith('09');
+    el.classList.toggle('error', el.value.length > 0 && !valid);
+    if (errEl) errEl.style.display = (el.value.length > 0 && !valid) ? 'block' : 'none';
+  }
+
+  // ── Email validation ──────────────────────────────────────────────────────
+  function register_validateEmail(el) {
+    const val = el.value.trim();
+    const errEl = document.getElementById('register-err-email');
+    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    el.classList.toggle('error', val.length > 0 && !valid);
+    if (errEl) errEl.style.display = (val.length > 0 && !valid) ? 'block' : 'none';
+    return valid;
+  }
+
+  // ── Address field validation ──────────────────────────────────────────────
+  function register_validateAddressField(el) {
+    const val = el.value.trim();
+    const errId = 'err-' + el.id.replace('r-addr-', 'addr-');
+    const errEl = document.getElementById(errId);
+    const valid = val.length > 0;
+    el.classList.toggle('error', !valid);
+    if (errEl) errEl.style.display = valid ? 'none' : 'block';
+    return valid;
+  }
+
+  // ── Zip Code validation ───────────────────────────────────────────────────
+  function register_validateZip(el) {
+    el.value = el.value.replace(/\D/g, '').slice(0, 4);
+    const errEl = document.getElementById('register-err-addr-zip');
+    const valid = /^\d{4}$/.test(el.value);
+    el.classList.toggle('error', el.value.length > 0 && !valid);
+    if (errEl) errEl.style.display = (el.value.length > 0 && !valid) ? 'block' : 'none';
+  }
+
+  // ── Student ID validation ─────────────────────────────────────────────────
+  function register_validateStudentID(el) {
+    const val = el.value.trim();
+    const errEl = document.getElementById('err-studentid');
+    // Format: YYYY-NNNNN (year dash digits)
+    const valid = /^\d{4}-\d{3,6}$/.test(val);
+    el.classList.toggle('error', val.length > 0 && !valid);
+    if (errEl) errEl.style.display = (val.length > 0 && !valid) ? 'block' : 'none';
+  }
+
+  // ── College / Faculty: transform select ↔ text input ─────────────────────
+  function register_handleCollegeChange(sel) {
+    if (sel.value === 'other') {
+      const group = document.getElementById('register-college-group');
+      const label = group.querySelector('label');
+      // Replace select with text input
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.className = 'form-control';
+      input.id = 'register-r-college';
+      input.placeholder = 'Please specify your college / faculty';
+      input.maxLength = 100;
+      input.setAttribute('data-was-other', 'true');
+      input.addEventListener('blur', function() {
+        if (!this.value.trim()) register_revertCollegeToSelect();
+      });
+      sel.replaceWith(input);
+      input.focus();
+    }
+  }
+
+  function register_revertCollegeToSelect() {
+    const group = document.getElementById('register-college-group');
+    const existing = document.getElementById('register-r-college');
+    if (!existing || existing.tagName !== 'INPUT') return;
+    const sel = document.createElement('select');
+    sel.className = 'form-control';
+    sel.id = 'register-r-college';
+    sel.onchange = function() { register_handleCollegeChange(this); };
+    const options = [
+      ['', 'Select college'],
+      ['College of Arts and Sciences', 'College of Arts and Sciences'],
+      ['College of Business and Accountancy', 'College of Business and Accountancy'],
+      ['College of Engineering and Technology', 'College of Engineering and Technology'],
+      ['College of Education', 'College of Education'],
+      ['College of Computing and Information Sciences', 'College of Computing and Information Sciences'],
+      ['College of Health Sciences', 'College of Health Sciences'],
+      ['College of Humanities and Social Sciences', 'College of Humanities and Social Sciences'],
+      ['College of Law', 'College of Law'],
+      ['College of Architecture and Fine Arts', 'College of Architecture and Fine Arts'],
+      ['College of Agriculture and Food Science', 'College of Agriculture and Food Science'],
+      ['College of Public Administration and Governance', 'College of Public Administration and Governance'],
+      ['College of Tourism and Hospitality Management', 'College of Tourism and Hospitality Management'],
+      ['Graduate School', 'Graduate School'],
+      ['Open University / Distance Learning', 'Open University / Distance Learning'],
+      ['other', 'Other (Specify)'],
+    ];
+    options.forEach(([val, text]) => {
+      const opt = document.createElement('option');
+      opt.value = val; opt.textContent = text;
+      sel.appendChild(opt);
+    });
+    existing.replaceWith(sel);
+  }
+
+  // ── Degree Program smart prefix ───────────────────────────────────────────
+  function register_handleDegreeInput(el) {
+    const value = el.value;
+    if (value === 'b' || value === 'B') {
+      el.value = 'Bachelor in ';
+    } else if (value === 'd' || value === 'D') {
+      el.value = 'Diploma in ';
+    } else if (value === 'm' || value === 'M') {
+      el.value = 'Master in ';
+    } else if (value === 'p' || value === 'P') {
+      el.value = 'Doctor of Philosophy in ';
+    }
+    register_validateDegreeField(el);
+  }
+
+  function register_validateDegreeField(el) {
+    const val = el.value.trim();
+    const errEl = document.getElementById('register-err-course');
+    const valid = val.length >= 5;
+    el.classList.toggle('error', val.length > 0 && !valid);
+    if (errEl) errEl.style.display = (val.length > 0 && !valid) ? 'block' : 'none';
+    return valid;
+  }
+
+  // ── GPA validation ────────────────────────────────────────────────────────
+  function register_validateGPA(el) {
+    // Only allow digits and one decimal point
+    el.value = el.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');
+    const val = parseFloat(el.value);
+    const errEl = document.getElementById('register-err-gpa');
+    const valid = !isNaN(val) && val >= 1.0 && val <= 5.0;
+    el.classList.toggle('error', el.value.length > 0 && !valid);
+    if (errEl) errEl.style.display = (el.value.length > 0 && !valid) ? 'block' : 'none';
+  }
+
+  // ── Units Enrolled validation ─────────────────────────────────────────────
+  function register_validateUnits(el) {
+    el.value = el.value.replace(/\D/g, '').slice(0, 2);
+    const val = parseInt(el.value, 10);
+    const errEl = document.getElementById('register-err-units');
+    const valid = !isNaN(val) && val >= 1 && val <= 30;
+    el.classList.toggle('error', el.value.length > 0 && !valid);
+    if (errEl) errEl.style.display = (el.value.length > 0 && !valid) ? 'block' : 'none';
+  }
+
+  function register_openLegalModal(type) {
+    const id = type === 'privacy' ? 'register-privacyModal' : 'register-termsModal';
+    document.getElementById(id).style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  function register_closeLegalModal(type) {
+    const id = type === 'privacy' ? 'register-privacyModal' : 'register-termsModal';
+    document.getElementById(id).style.display = 'none';
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      register_closeLegalModal('privacy');
+      register_closeLegalModal('terms');
+    }
+  });
+  document.getElementById('register-privacyModal').addEventListener('click', function(e) {
+    if (e.target === this) register_closeLegalModal('privacy');
+  });
+  document.getElementById('register-termsModal').addEventListener('click', function(e) {
+    if (e.target === this) register_closeLegalModal('terms');
+  });
+
+  // =============================================
+  // REPLACED register_submitRegistration() with API call
+  // =============================================
+  async function register_submitRegistration() {
+    if (!register_validateStep(2)) return;
+
+    const btn = document.querySelector('#register-step3 .btn-gold');
+    btn.textContent = 'Creating account…';
+    btn.disabled = true;
+
+    const payload = {
+      username:          document.getElementById('register-r-username').value.trim(),
+      email:             document.getElementById('register-r-email').value.trim(),
+      password:          document.getElementById('register-r-password').value,
+      last_name:         document.getElementById('register-r-lastname').value.trim(),
+      first_name:        document.getElementById('register-r-firstname').value.trim(),
+      middle_name:       document.getElementById('register-r-middlename')?.value.trim() || '',
+      suffix:            document.getElementById('register-r-suffix')?.value || '',
+      date_of_birth:     document.getElementById('register-r-dob').value,
+      sex:               document.getElementById('register-r-sex').value,
+      civil_status:      document.getElementById('register-r-civil')?.value || 'Single',
+      contact_number:    document.getElementById('register-r-phone').value.replace(/\D/g,''),
+      addr_street:       document.getElementById('register-r-addr-street').value.trim(),
+      addr_barangay:     document.getElementById('register-r-addr-barangay').value.trim(),
+      addr_municipality: document.getElementById('register-r-addr-municipality').value.trim(),
+      addr_province:     document.getElementById('register-r-addr-province').value.trim(),
+      addr_zip:          document.getElementById('register-r-addr-zip').value.trim(),
+      student_id:        document.getElementById('register-r-studentid')?.value.trim() || '',
+      year_level:        parseInt(document.getElementById('register-r-yearlevel')?.value) || null,
+      college:           document.getElementById('register-r-college')?.value || '',
+      degree_program:    document.getElementById('register-r-course')?.value.trim() || '',
+      gpa:               parseFloat(document.getElementById('register-r-gpa')?.value) || null,
+      enrolled_units:    parseInt(document.getElementById('register-r-units')?.value) || null,
+      father_name:       document.getElementById('register-r-fathername')?.value.trim() || '',
+      father_occ:        document.getElementById('register-r-fatherocc')?.value.trim() || '',
+      mother_name:       document.getElementById('register-r-mothername')?.value.trim() || '',
+      mother_occ:        document.getElementById('register-r-motherocc')?.value.trim() || '',
+    };
+
+    // Optional numeric fields: omit entirely when blank instead of sending null,
+    // since the backend schema (Joi) rejects null for optional number fields.
+    ['year_level', 'gpa', 'enrolled_units'].forEach(key => {
+      if (payload[key] === null || Number.isNaN(payload[key])) delete payload[key];
+    });
+
+    try {
+      const res = await fetch('/api/auth/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+
+      if (!res.ok) {
+        btn.textContent = '✓ Create My Account';
+        btn.disabled = false;
+        // Show detailed error messages
+        if (data.details) {
+          alert('Registration failed:\n\n' + data.details.join('\n'));
+        } else if (data.error) {
+          alert('Registration failed: ' + data.error);
+        } else {
+          alert('Registration failed. Please try again.');
+        }
+        return;
+      }
+
+      // Show success modal on successful registration
+      document.getElementById('register-successModal').style.display = 'flex';
+      btn.textContent = '✓ Create My Account';
+      btn.disabled = false;
+    } catch (err) {
+      btn.textContent = '✓ Create My Account';
+      btn.disabled = false;
+      alert('Network error. Please check your connection and try again.');
+    }
+  }
+</script>
+
+</section>
+
+<script>
+  // ---- Iskolarly mini-router ----
+  // One HTML file standing in for 3 routes: #login, #admin, #register
+  // IDs and functions inside were prefixed (login_ / admin_ / register_) during the merge.
+  function spaNavigate(page) {
+    document.querySelectorAll('.spa-section').forEach(s => s.style.display = 'none');
+    const el = document.getElementById('page-' + page);
+    if (el) el.style.display = 'block';
+    window.scrollTo({ top: 0 });
+  }
+  function spaRouteFromHash() {
+    const page = (location.hash || '#login').slice(1);
+    spaNavigate(page);
+  }
+  window.addEventListener('hashchange', spaRouteFromHash);
+  document.addEventListener('DOMContentLoaded', spaRouteFromHash);
+</script>
+</body>
+</html>
